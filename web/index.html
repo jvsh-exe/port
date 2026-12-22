@@ -16,23 +16,30 @@
     <link href="styles.css" rel="stylesheet">
     <script defer="" src="portfolio.js"></script>
   <style>
-      /* Use the site's regular Great Vibes face for every letter, including the j. */
-      .hero .hero-body h1,
+      /* Keep the navigation signature in Great Vibes. */
       .hero .wordmark {
         font-family: "Jxsh wordmark1", "Jxsh wordmark", Georgia, serif;
         font-style: normal;
         font-weight: 400;
         letter-spacing: normal;
         font-synthesis: none;
+        transform: none;
       }
-      .hero .wordmark { transform: none; }
-      .hero .hero-body h1 { padding-left: 0; }
+
+      .hero .hero-body h1 {
+        font-family: Inter, "Segoe UI", sans-serif;
+        font-style: normal;
+        font-weight: 720;
+        font-optical-sizing: auto;
+        letter-spacing: -.016em;
+        line-height: 1.06;
+        padding: 0;
+      }
       .hero h1 .gradient-name {
         font: inherit;
         letter-spacing: inherit;
-        /* The tail of the j extends 0.397em left of its starting point. */
-        padding: .1em .16em .18em .45em;
-        margin: -.1em 0 -.18em;
+        padding: .08em .1em .14em;
+        margin: -.08em -.1em -.14em;
       }
 
       .experience-video, .experience-video .project-video { position:relative; isolation:isolate; pointer-events:auto !important; z-index:2; min-width:0; }
