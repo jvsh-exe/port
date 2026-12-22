@@ -12,9 +12,29 @@
     <link href="assets/icon.svg" rel="icon" type="image/svg+xml">
     <link as="image" href="assets/TECHURA-Wallpaper-Desktop-3840x2160-001.webp" rel="preload">
     <link as="font" crossorigin="" href="assets/inter.woff2" rel="preload" type="font/woff2">
+    <link as="font" crossorigin href="assets/GreatVibes-Regular.ttf" rel="preload" type="font/ttf">
     <link href="styles.css" rel="stylesheet">
     <script defer="" src="portfolio.js"></script>
   <style>
+      /* Use the site's regular Great Vibes face for every letter, including the j. */
+      .hero .hero-body h1,
+      .hero .wordmark {
+        font-family: "Jxsh wordmark1", "Jxsh wordmark", Georgia, serif;
+        font-style: normal;
+        font-weight: 400;
+        letter-spacing: normal;
+        font-synthesis: none;
+      }
+      .hero .wordmark { transform: none; }
+      .hero .hero-body h1 { padding-left: 0; }
+      .hero h1 .gradient-name {
+        font: inherit;
+        letter-spacing: inherit;
+        /* The tail of the j extends 0.397em left of its starting point. */
+        padding: .1em .16em .18em .45em;
+        margin: -.1em 0 -.18em;
+      }
+
       .experience-video, .experience-video .project-video { position:relative; isolation:isolate; pointer-events:auto !important; z-index:2; min-width:0; }
       .experience-video .project-video { margin:20px 0 0; }
       .experience-video video { display:block; position:relative; z-index:3; pointer-events:auto !important; width:100%; max-width:100%; aspect-ratio:16/9; background:#080d13; border-radius:10px; object-fit:contain; }
