@@ -1,0 +1,9 @@
+{
+  "name": "jxsh-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "npm run build && node --check dist/portfolio.js && node scripts/check.mjs"
+  }
+}
