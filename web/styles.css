@@ -2298,108 +2298,229 @@ footer#connect #site-footer.jx-base {
 .project-video figcaption {
     margin-top: 10px;
     pointer-events: none;
-}/* Spotify full-cover artwork */
+}/* =========================================
+   SPOTIFY — COMPACT IMMERSIVE ACTIVITY
+   ========================================= */
 
-.hero-body .live-music:not([hidden]) {
-  position: relative;
+.live-cards .live-card.live-music:has(.live-rail):not([hidden]) {
+  position: relative !important;
   display: flex !important;
-  align-items: flex-end;
-  min-height: 155px;
+  align-items: flex-end !important;
+  isolation: isolate;
+  overflow: hidden !important;
+
+  width: 100% !important;
+  min-height: 145px !important;
+  box-sizing: border-box;
+
   padding: 16px !important;
   margin: 8px 0 !important;
-  border-radius: 12px;
-  overflow: hidden;
-  isolation: isolate;
-  background: #121212;
-  border: 1px solid #ffffff15;
+
+  border: 1px solid #ffffff20 !important;
+  border-radius: 12px !important;
+
+  background: #121212 !important;
+  box-shadow: none !important;
+
+  text-decoration: none !important;
 }
 
-/* Full-size album artwork */
+/* Full-card album artwork */
 
-.hero-body .live-music .live-art {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: 0;
-  z-index: -2;
+.live-cards .live-card.live-music:has(.live-rail) .live-art {
+  position: absolute !important;
+  inset: 0 !important;
+
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+
+  aspect-ratio: auto !important;
+  border-radius: 0 !important;
+
+  overflow: hidden !important;
+  background: #121212 !important;
+
+  z-index: -3 !important;
 }
 
-.hero-body .live-music .live-art img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
+.live-cards .live-card.live-music:has(.live-rail) .live-art img {
+  display: block !important;
+
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  border-radius: 0 !important;
+
+  filter: brightness(.8) saturate(1.1);
+  transition: transform .6s ease;
 }
 
-/* Dark gradient for readable text */
+/* Dark gradient */
 
-.hero-body .live-music::before {
+.live-cards .live-card.live-music:has(.live-rail)::before {
   content: '';
   position: absolute;
   inset: 0;
-  z-index: -1;
+
+  z-index: -2;
+  pointer-events: none;
+
   background: linear-gradient(
     180deg,
-    rgba(0, 0, 0, 0.12) 0%,
-    rgba(0, 0, 0, 0.45) 40%,
-    rgba(0, 0, 0, 0.92) 100%
-  );
+    rgba(0, 0, 0, .10) 0%,
+    rgba(0, 0, 0, .35) 30%,
+    rgba(0, 0, 0, .75) 65%,
+    rgba(0, 0, 0, .95) 100%
+  ) !important;
+}
+
+/* Remove unnecessary secondary overlay */
+
+.live-cards .live-card.live-music:has(.live-rail)::after {
+  content: none !important;
 }
 
 /* Song information */
 
-.hero-body .live-music .live-copy {
-  position: relative;
-  width: 100%;
+.live-cards .live-music:has(.live-rail) .live-copy {
+  position: relative !important;
+  z-index: 2;
+
+  display: block !important;
+  width: 100% !important;
   min-width: 0;
-  z-index: 1;
 }
 
-.hero-body .live-music .live-label {
-  color: #1ed760;
-  font-size: 10px;
-  font-weight: 700;
+/* Minimal Spotify branding */
+
+.live-cards .live-music:has(.live-rail) .live-label {
+  display: flex !important;
+  align-items: center;
+  gap: 6px;
+
+  padding: 0 !important;
+  margin: 0 0 8px !important;
+
+  background: none !important;
+  border: none !important;
+  backdrop-filter: none !important;
+
+  color: #1ed760 !important;
+
+  font-size: 10px !important;
+  font-weight: 650;
   letter-spacing: 1px;
 }
 
-.hero-body .live-music .live-title {
-  color: #ffffff;
-  font-size: 18px;
-  font-weight: 700;
-  margin: 5px 0 3px;
-  text-shadow: 0 2px 8px #000;
+.live-cards .live-music:has(.live-rail) .live-label svg {
+  width: 14px !important;
+  height: 14px !important;
 }
 
-.hero-body .live-music .live-note {
-  color: #e0e0e0;
-  font-size: 13px;
-  text-shadow: 0 2px 8px #000;
+.live-cards .live-music:has(.live-rail) .live-label::after {
+  display: none !important;
 }
 
-/* Playback progress */
+/* Track title */
 
-.hero-body .live-music .live-foot {
-  color: #ffffff;
-  font-size: 11px;
-  margin-top: 12px;
+.live-cards .live-music:has(.live-rail) .live-title {
+  display: block !important;
+
+  margin: 0 0 3px !important;
+
+  color: #fff !important;
+  font-size: 17px !important;
+  font-weight: 650 !important;
+  line-height: 1.3;
+  letter-spacing: -.4px;
+
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  text-shadow: 0 2px 8px #0008;
 }
 
-.hero-body .live-music .live-rail {
-  height: 4px;
-  background: #ffffff40;
+/* Artist */
+
+.live-cards .live-music:has(.live-rail) .live-note {
+  color: #ffffffb5 !important;
+  font-size: 12px !important;
+  font-weight: 400;
+  line-height: 1.4;
 }
 
-.hero-body .live-music .live-fill {
-  background: #1ed760;
+/* Playback controls */
+
+.live-cards .live-music:has(.live-rail) .live-foot:not([hidden]) {
+  display: flex !important;
+  align-items: center;
+
+  gap: 9px !important;
+  margin-top: 12px !important;
+
+  color: #ffffffa8 !important;
+  font-size: 10px !important;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
-/* Hover animation */
+/* Progress track */
 
-.hero-body .live-music .live-art img {
-  transition: transform 0.4s ease;
+.live-cards .live-music:has(.live-rail) .live-rail {
+  flex: 1;
+  height: 3px !important;
+
+  border-radius: 20px !important;
+  background: #ffffff35 !important;
+  overflow: hidden;
 }
 
-.hero-body .live-music:hover .live-art img {
-  transform: scale(1.06);
+/* Progress indicator */
+
+.live-cards .live-music:has(.live-rail) .live-fill {
+  height: 100%;
+  border-radius: 20px !important;
+
+  background: #1ed760 !important;
+  box-shadow: none !important;
+
+  transition: width 1s linear;
+}
+
+/* Subtle hover */
+
+.live-cards .live-music:has(.live-rail):hover {
+  border-color: #ffffff40 !important;
+}
+
+.live-cards .live-music:has(.live-rail):hover .live-art img {
+  transform: scale(1.05);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .live-cards .live-card.live-music:has(.live-rail):not([hidden]) {
+    min-height: 135px !important;
+    padding: 14px !important;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .live-cards .live-music .live-art img,
+  .live-cards .live-music .live-fill {
+    transition: none !important;
+    transform: none !important;
+  }
 }
