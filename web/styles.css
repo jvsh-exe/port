@@ -2298,4 +2298,108 @@ footer#connect #site-footer.jx-base {
 .project-video figcaption {
     margin-top: 10px;
     pointer-events: none;
+}/* Spotify full-cover artwork */
+
+.hero-body .live-music:not([hidden]) {
+  position: relative;
+  display: flex !important;
+  align-items: flex-end;
+  min-height: 155px;
+  padding: 16px !important;
+  margin: 8px 0 !important;
+  border-radius: 12px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #121212;
+  border: 1px solid #ffffff15;
+}
+
+/* Full-size album artwork */
+
+.hero-body .live-music .live-art {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  z-index: -2;
+}
+
+.hero-body .live-music .live-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Dark gradient for readable text */
+
+.hero-body .live-music::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.12) 0%,
+    rgba(0, 0, 0, 0.45) 40%,
+    rgba(0, 0, 0, 0.92) 100%
+  );
+}
+
+/* Song information */
+
+.hero-body .live-music .live-copy {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  z-index: 1;
+}
+
+.hero-body .live-music .live-label {
+  color: #1ed760;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hero-body .live-music .live-title {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 5px 0 3px;
+  text-shadow: 0 2px 8px #000;
+}
+
+.hero-body .live-music .live-note {
+  color: #e0e0e0;
+  font-size: 13px;
+  text-shadow: 0 2px 8px #000;
+}
+
+/* Playback progress */
+
+.hero-body .live-music .live-foot {
+  color: #ffffff;
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+.hero-body .live-music .live-rail {
+  height: 4px;
+  background: #ffffff40;
+}
+
+.hero-body .live-music .live-fill {
+  background: #1ed760;
+}
+
+/* Hover animation */
+
+.hero-body .live-music .live-art img {
+  transition: transform 0.4s ease;
+}
+
+.hero-body .live-music:hover .live-art img {
+  transform: scale(1.06);
 }
