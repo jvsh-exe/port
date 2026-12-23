@@ -41,6 +41,18 @@ setInterval(showTime, 30000);
 
 one('#print-resume')?.addEventListener('click', () => window.print());
 
+/* Stop videos when the user switches tabs or closes a project. */
+
+one('#experience .filters')?.addEventListener('change', () => {
+  all('#experience video').forEach(video => video.pause());
+});
+
+all('.case[popover] video').forEach(video => {
+  video.closest('[popover]').addEventListener('toggle', event => {
+    if (event.newState === 'closed') video.pause();
+  });
+});
+
 /* Discord bot preview */
 
 const examples = {

@@ -8,14 +8,14 @@
 }
 @font-face {
   font-family: "Jxsh wordmark";
-  src: url("assets/fonts/GreatVibes-Regular.ttf") format("truetype");
+  src: url("assets/fonts/great-vibes-regular.ttf") format("truetype");
   font-style: italic;
   font-weight: 700;
   font-display: swap;
 }
 @font-face {
   font-family: "Jxsh wordmark1";
-  src: url("assets/fonts/GreatVibes-Regular.ttf") format("truetype");
+  src: url("assets/fonts/great-vibes-regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -83,7 +83,7 @@ img { display: block; width: 100%; height: auto; }
     linear-gradient(0deg, var(--page) 0%, rgb(8 13 19 / 68%) 7%, transparent 32%),
     linear-gradient(90deg, rgb(6 13 23 / 65%), rgb(6 13 23 / 26%) 46%, transparent 72%),
     linear-gradient(180deg, rgb(5 13 25 / 44%), transparent 38%),
-    url("assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp") 63% 50% / cover no-repeat;
+    url("assets/branding/backgrounds/techura-wallpaper.png") 63% 50% / cover no-repeat;
 }
 .hero-inner {
   min-height: clamp(39rem, 83svh, 61rem);
@@ -317,7 +317,7 @@ footer {
   background:
     linear-gradient(0deg, #080d13fa, #080d13a3 56%, var(--page)),
     linear-gradient(90deg, #080d13, transparent 94%),
-    url("assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp") center 63% / cover;
+    url("assets/branding/backgrounds/techura-wallpaper.png") center 63% / cover;
   padding: clamp(4rem, 6.75vw, 7rem) 0 2rem;
   border-top: 1px solid var(--line);
 }
@@ -409,7 +409,7 @@ html:has(.case:popover-open) { overflow: hidden; }
     background:
       linear-gradient(0deg, var(--page), transparent 17%),
       linear-gradient(180deg, #101f30 0%, #132438 41.1%, rgb(14 28 44 / 78%) 48%, transparent 64%),
-      url("assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp") 74% bottom / auto 68% no-repeat,
+      url("assets/branding/backgrounds/techura-wallpaper.png") 74% bottom / auto 68% no-repeat,
       #132438;
   }
   .hero-inner { min-height: clamp(43rem, 92svh, 53rem); }
@@ -559,7 +559,7 @@ html:has(.case:popover-open) { overflow: hidden; }
 .folder-art i::before { content:""; position:absolute; left:0;top:-13%;width:47%;height:13%;border-radius:.5rem .8rem 0 0; background:#ffd17d8c; }
 .folder-art i:nth-child(2) {left:73%;top:65%;}
 .folder-art i:nth-child(3) {left:20%;top:92%;}
-.portfolio-art { background:linear-gradient(90deg,#0314264d,#05122380,#07172b4d),url("assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp") center 55%/cover; }
+.portfolio-art { background:linear-gradient(90deg,#0314264d,#05122380,#07172b4d),url("assets/branding/backgrounds/techura-wallpaper.png") center 55%/cover; }
 .portfolio-art .art-label { padding:.4em .8em; background:#091725a8; border:1px solid #fff3; border-radius:.55em; }
 .portfolio-art .icon { color:#a6dfff; }
 .lens-art { position:absolute; inset:11% 7%; border:1px solid #d5eefb4d; border-radius:.7rem; }
@@ -647,7 +647,7 @@ button:disabled { cursor:wait; opacity:.65; }
 .form-response button { display:block; margin:.75rem 0 .1rem; color:inherit; }
 .form-response a { color:inherit; }
 .form-response .minor { white-space:normal; }
-.receipt { min-height:100svh; display:grid; place-items:center; padding:6vw; background:linear-gradient(#07102188,#040910e8),url("assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp") 65% center / cover; }
+.receipt { min-height:100svh; display:grid; place-items:center; padding:6vw; background:linear-gradient(#07102188,#040910e8),url("assets/branding/backgrounds/techura-wallpaper.png") 65% center / cover; }
 .receipt main { width:min(100%,34rem); padding:clamp(1.5rem,5vw,3rem); background:#0b1522f2; border:1px solid var(--line); border-radius:1.25rem; }
 .receipt h1 { font-size:clamp(1.8rem,5vw,2.7rem); margin:1.25rem 0; }
 .receipt p { color:var(--soft); margin-bottom:1.7rem; }

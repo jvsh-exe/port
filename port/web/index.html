@@ -1,0 +1,1380 @@
+<!doctype html>
+<html data-mode="portable" lang="en-AU">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="#080d13" name="theme-color">
+    <title>🥂 jxsh</title>
+    <link rel="icon" type="image/png" href="https://api.lanyard.rest/1583537522330574879.png">
+    <meta content="jxsh - 1583537522330574879 | Explore my IT infrastructure projects at Techura Group, Discord tools at Flare Systems and community work in Western Australia." name="description">
+    <meta content="jxsh - 1583537522330574879" property="og:title">
+    <meta content="IT infrastructure, Discord development and youth mentoring in Western Australia." property="og:description">
+    <meta content="website" property="og:type">
+    <link href="assets/branding/favicon/icon.svg" rel="icon" type="image/svg+xml">
+    <link as="image" href="assets/branding/backgrounds/techura-wallpaper.png" rel="preload">
+    <link as="font" crossorigin="" href="assets/fonts/inter.woff2" rel="preload" type="font/woff2">
+    <!-- Discord Embed -->
+    <meta property="og:title" content="🥂 jxsh">
+    <meta property="og:description" content="IT Infrastructure • Discord Development • Entrepreneurship">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jxsh-portfolio.vercel.app/">
+    <meta property="og:image" content="https://api.lanyard.rest/1583537522330574879.png">
+    <meta property="og:site_name" content="jxsh | Portfolio">
+    <meta name="theme-color" content="#5865F2">
+    <link as="font" crossorigin href="assets/fonts/great-vibes-regular.ttf" rel="preload" type="font/ttf">
+    <link href="styles.css" rel="stylesheet">
+    <script defer="" src="portfolio.js"></script>
+  <style>
+      
+      .hero .wordmark {
+        font-family: "Jxsh wordmark1", "Jxsh wordmark", Georgia, serif;
+        font-style: normal;
+        font-weight: 400;
+        letter-spacing: normal;
+        font-synthesis: none;
+        transform: none;
+      }
+
+      .hero .hero-body h1 {
+        font-family: Inter, "Segoe UI", sans-serif;
+        font-style: normal;
+        font-weight: 720;
+        font-optical-sizing: auto;
+        letter-spacing: -.016em;
+        line-height: 1.06;
+        padding: 0;
+      }
+      .hero h1 .gradient-name {
+        font: inherit;
+        letter-spacing: inherit;
+        padding: .08em .1em .14em;
+        margin: -.08em -.1em -.14em;
+      }
+
+      .experience-video, .experience-video .project-video { position:relative; isolation:isolate; pointer-events:auto !important; z-index:2; min-width:0; }
+      .experience-video .project-video { margin:20px 0 0; }
+      .experience-video video { display:block; position:relative; z-index:3; pointer-events:auto !important; width:100%; max-width:100%; aspect-ratio:16/9; background:#080d13; border-radius:10px; object-fit:contain; }
+      .experience-video::before,.experience-video::after,.project-video::before,.project-video::after { pointer-events:none !important; }
+      .experience-video figcaption { margin-top:10px; }
+      .video-direct { display:inline-block; margin-top:8px; font-size:.8rem; text-decoration:underline; pointer-events:auto !important; }
+      .video-error { font-size:.85rem; }
+
+      #about { display: block; }
+      #about .bio-columns { display: grid; gap: 0 clamp(2rem, 5vw, 5rem); }
+      #experience .filters { margin: 0; }
+      #experience .section-heading { margin-bottom: clamp(1.6rem, 3vw, 2.5rem); }
+      #experience li { min-width: 0; padding: 0; }
+      #experience h3 {
+        display: flex;
+        align-items: center;
+        gap: .7rem;
+        margin: 0;
+        font-size: clamp(1.18rem, 1.7vw, 1.45rem);
+        font-weight: 590;
+        line-height: 1.25;
+      }
+      #experience h3 .icon { margin: 0; width: 1.1em; height: 1.1em; }
+      #experience .position { margin: .65rem 0 .15rem; font-size: 1rem; }
+      #experience .dates { color: var(--muted); font-size: .9rem; }
+      #experience .summary { max-width: 64ch; margin-top: .85rem; font-size: 1rem; line-height: 1.65; color: var(--soft); }
+      #experience .work-list li { display: grid; gap: 1.25rem; align-items: center; }
+      #experience .work-list li + li { padding-top: 2rem; margin-top: 2rem; }
+      #experience .textlink { margin-top: .85rem; font-size: .95rem; }
+      #experience .textlink:hover { text-decoration-color: currentColor; }
+      #experience .experience-video { margin: 0; }
+      #experience figcaption {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: .25rem .75rem;
+        margin: 0;
+        padding: .7rem 1rem !important;
+      }
+      #experience figcaption span { color: var(--muted); font-size: .875rem; }
+      .community .experience-grid { display: grid; gap: 1.8rem clamp(2rem, 4vw, 4rem); }
+      #experience .experience-grid li { display: block; border: 0; }
+      #experience .study-list h3 { font-size: 1.1rem; }
+      #experience .study-list p { margin: .5rem 0 0 1.9rem; color: var(--muted); }
+
+      @media (min-width: 48rem) {
+        #about .bio-columns, #experience .experience-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+        #experience .work-list li { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 6%; }
+      }
+      @media (min-width: 62rem) {
+        #experience .mentor-list { grid-template-columns: repeat(3, minmax(0,1fr)); }
+      }
+      @media (max-width: 55rem) {
+        .hero .navbar .menu { gap: .75rem; }
+      }
+      @media (max-width: 45rem) {
+        .hero .navbar .menu { gap: .35rem; }
+        #experience .filters { width: 100%; justify-content: space-between; }
+        #experience .filters label { font-size: .875rem; }
+      }
+      @media (max-width: 29rem) {
+        .hero .navbar .menu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 .4rem; }
+        .hero .navbar .menu a { font-size: .875rem; padding-block: .55rem; text-align: center; }
+      }
+
+      /* Discord roles */
+      #discord-roles .staff-intro {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.82fr);
+        align-items: center;
+        gap: 1.5rem 5%;
+        margin-bottom: clamp(2rem, 4vw, 3.5rem);
+      }
+      #discord-roles .staff-profiles { display: grid; gap: 1.25rem; }
+      #discord-roles .staff-profile { display: flex; gap: 1rem; align-items: center; }
+      #discord-roles .staff-profile .position { margin: .28rem 0 0; color: var(--accent); font-weight: 520; }
+      #discord-roles .staff-icon {
+        display: grid;
+        flex: none;
+        place-items: center;
+        width: var(--icon-size, 4.25rem);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        background: var(--icon-bg, #1b2028);
+        color: var(--icon-fg, var(--accent));
+        box-shadow: inset 0 0 0 1px #ffffff0d;
+      }
+      #discord-roles .staff-icon img {
+        width: 100%;
+        height: 100%;
+        aspect-ratio: 1;
+        object-fit: contain;
+        border-radius: inherit;
+      }
+      #discord-roles .staff-icon .inset-logo { width: 78%; height: 78%; border-radius: 0; }
+      #discord-roles .staff-icon .full-logo { border-radius: 0; }
+      #discord-roles .staff-icon svg { color: inherit; width: 54%; height: 54%; }
+      #experience .staff-overview .summary { margin-top: .6rem; max-width: 68ch; }
+      #experience .history-heading { display: flex; align-items: center; justify-content: space-between; gap: .7rem 1.2rem; flex-wrap: wrap; margin-bottom: .85rem; }
+      #experience .history-heading .textlink { margin: 0; padding-block: .5rem; }
+      #staff-history { --icon-size: 2.75rem; --icon-gap: 1rem; border-top: 1px solid var(--line); }
+      #staff-history summary {
+        display: grid;
+        grid-template-columns: var(--icon-size) minmax(0, 1fr) minmax(0, 1.82fr) 1.25rem;
+        gap: .5rem var(--icon-gap);
+        align-items: center;
+        padding-block: .92rem;
+        line-height: 1.5;
+      }
+      #staff-history .staff-name { font-weight: 570; }
+      #staff-history .staff-title { color: var(--soft); font-weight: 430; font-size: 1rem; letter-spacing: -.01em; text-wrap: pretty; }
+      #staff-history .plus { margin: 0; width: .95rem; height: .95rem; justify-self: center; }
+      #staff-history details[open] .plus { color: var(--accent); }
+      #staff-history .staff-body { padding: 0 1.75rem 1.35rem calc(var(--icon-size) + var(--icon-gap)); }
+      #staff-history .staff-body p { font-size: 1rem; line-height: 1.65; max-width: 81ch; color: var(--muted); }
+      #staff-history .staff-body .dates { font-size: .9rem; margin-bottom: .35rem; }
+      @media (max-width: 56rem) {
+        #discord-roles .staff-intro { grid-template-columns: minmax(0, 1fr); }
+        #discord-roles .staff-profiles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); --icon-size: 3.6rem; }
+        #staff-history { --icon-size: 2.5rem; --icon-gap: .75rem; }
+        #staff-history summary { grid-template-columns: var(--icon-size) minmax(0, 1fr) 1.1rem; row-gap: .2rem; }
+        #staff-history .staff-icon { grid-area: 1 / 1 / 3 / 2; }
+        #staff-history .staff-title { grid-column: 2; font-size: .95rem; }
+        #staff-history .plus { grid-area: 1 / 3 / 3 / 4; }
+        #staff-history .staff-body { padding-right: .25rem; }
+        #experience .history-heading { gap: .25rem 1rem; }
+      }
+      @media (max-width: 30rem) {
+        #staff-history { --icon-size: 2.25rem; --icon-gap: .65rem; }
+        #staff-history .staff-body { padding-left: 0; }
+        #staff-history .staff-icon { align-self: start; margin-top: .25rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0">
+      <symbol id="github" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" d="M12 .65a11.55 11.55 0 0 0-3.65 22.51c.58.11.79-.25.79-.56v-2.17c-3.21.7-3.89-1.36-3.89-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.71.08-.71 1.16.09 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.74.4-1.25.73-1.54-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.1-.12-.3-.52-1.47.12-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.06.74.81 1.19 1.84 1.19 3.1 0 4.44-2.7 5.42-5.28 5.71.42.36.79 1.06.79 2.14v3.18c0 .31.21.68.8.56A11.55 11.55 0 0 0 12 .65Z"/>
+      </symbol>
+      <symbol id="discord" viewBox="0 0 24 24">
+        <path fill="currentColor" stroke="none" fill-rule="evenodd" d="M20.3 4.55a19 19 0 0 0-4.8-1.5l-.6 1.24a17.6 17.6 0 0 0-5.8 0l-.63-1.24a19.4 19.4 0 0 0-4.82 1.5C.58 9.16-.26 13.66.13 18.1a19.8 19.8 0 0 0 5.92 3l1.2-1.97a12.2 12.2 0 0 1-1.9-.95l.48-.36c3.74 1.72 8.56 1.72 12.33 0l.49.36c-.61.37-1.23.68-1.9.95l1.18 1.97a19.3 19.3 0 0 0 5.95-3c.48-5.13-.88-9.61-3.58-13.55ZM8.05 15.65c-1.18 0-2.16-1.1-2.16-2.45s.95-2.46 2.16-2.46 2.2 1.12 2.17 2.46c0 1.35-.96 2.45-2.17 2.45Zm7.91 0c-1.19 0-2.17-1.1-2.17-2.45s.95-2.46 2.17-2.46 2.19 1.12 2.17 2.46c0 1.35-.95 2.45-2.17 2.45Z"/>
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.8-8 12-8 12s-8-6.2-8-12a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+      <symbol id="layers" viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></symbol>
+      <symbol id="chat" viewBox="0 0 24 24"><path d="M21.5 11.5A9.45 9.45 0 0 1 12 21a10 10 0 0 1-4.7-1.2l-5 1.5 1.57-4.95A9.55 9.55 0 1 1 21.5 11.5Z"/><path d="M8 11.5h.1m3.85 0h.1m3.85 0h.1" stroke-width="2.4"/></symbol>
+      <symbol id="mouse" viewBox="0 0 24 24"><rect x="5.4" y="1.5" width="13.2" height="21" rx="6.6"/><path d="M12 6v4"/></symbol>
+      <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.75"/><ellipse cx="12" cy="12" rx="4.25" ry="9.75"/><path d="M2.25 12h19.5"/></symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="book" viewBox="0 0 24 24"><path d="M12 6c-2.9-2.1-6.4-2.6-10-1.2v14c3.6-1.4 7.1-.9 10 1.2 2.9-2.1 6.4-2.6 10-1.2v-14C18.4 3.4 14.9 3.9 12 6Zm0 0v14"/></symbol>
+      <symbol id="code" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></symbol>
+      <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.65"/><path d="M2 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1M16 4a3.6 3.6 0 0 1 0 7m2 3.5a5.5 5.5 0 0 1 4 5.5"/></symbol>
+      <symbol id="server" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="7" rx="2"/><rect x="2" y="14" width="20" height="7" rx="2"/><path d="M6 6.5h.1M6 17.5h.1" stroke-width="2.5"/></symbol>
+      <symbol id="briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M2 12c6 3 14 3 20 0m-10 1v3"/></symbol>
+      <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 1 1-.5-9.98 7.1 7.1 0 0 1 13.8 1.13A4.5 4.5 0 0 1 18 19Z"/></symbol>
+      <symbol id="network" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4m-7 4v-4h14v4"/></symbol>
+      <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 4.8-3.3 8.7-8 11-4.7-2.3-8-6.2-8-11V5Z"/><path d="m9 12 2 2 4-4"/></symbol>
+      <symbol id="window" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M8 9v11"/></symbol>
+      <symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></symbol>
+      <symbol id="voice" viewBox="0 0 24 24"><path d="M3 9v6m4.5-9v12M12 2v20m4.5-16v12M21 9v6" stroke-width="2"/></symbol>
+      <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+      <symbol id="print" viewBox="0 0 24 24"><path d="M6 8V3h12v5M6 17H2V8h20v9h-4m-12-4h12v8H6zm12-2h.1"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+
+
+      <symbol id="staff-waves" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 12c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1M2 18c.6.5 1.2 1 2.5 1c2.5 0 2.5-2 5-2c2.6 0 2.4 2 5 2c2.5 0 2.5-2 5-2c1.3 0 1.9.5 2.5 1"/></symbol>
+      <symbol id="staff-shell" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 11a2 2 0 1 1-4 0a4 4 0 0 1 8 0a6 6 0 0 1-12 0a8 8 0 0 1 16 0a10 10 0 1 1-20 0a11.93 11.93 0 0 1 2.42-7.22a2 2 0 1 1 3.16 2.44"/></symbol>
+      <symbol id="staff-compass" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76l-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></g></symbol>
+      <symbol id="staff-sunset" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9V3m3 3l-3 3l-3-3m7 11a4 4 0 0 0-8 0m11.07-7.07l-1.41 1.41M2 17h2m16 0h2m0 4H2M4.93 9.93l1.41 1.41"/></symbol>
+      <symbol id="staff-sailboat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 2v15m-3 5a4 4 0 0 1-4-4a1 1 0 0 1 1-1h16a1 1 0 0 1 1 1a4 4 0 0 1-4 4zM9.159 2.46a1 1 0 0 1 1.521-.193l9.977 8.98A1 1 0 0 1 20 13H4a1 1 0 0 1-.824-1.567z"/></symbol>
+      <symbol id="staff-clover" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16.17 7.83L2 22m2.02-10a2.827 2.827 0 1 1 3.81-4.17A2.827 2.827 0 1 1 12 4.02a2.827 2.827 0 1 1 4.17 3.81A2.827 2.827 0 1 1 19.98 12a2.827 2.827 0 1 1-3.81 4.17A2.827 2.827 0 1 1 12 19.98a2.827 2.827 0 1 1-4.17-3.81A1 1 0 1 1 4 12m3.83-4.17l8.34 8.34"/></symbol>
+    </svg>
+    
+    <header class="hero" id="home">
+      <div class="wrap hero-inner">
+        <nav aria-label="Main navigation" class="navbar">
+          <a aria-label="Jxsh home" class="wordmark" href="#home">Jxsh<span>.</span></a>
+          <div class="menu"> <a href="#projects">Projects</a> <a href="#about">About</a> <a href="#experience">Experience</a> <a href="#timeline">Timeline</a> <a href="#skills">Skills</a> <a href="#reviews">Reviews</a> </div>
+          <a class="connect-link" href="#connect"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>Let’s connect</a>
+        </nav>
+        <div class="hero-body">
+          <h1><span class="gradient-name">jxsh</span> <span class="identifier"></span></h1>
+          <p class="intro">Founder & Managing Director at <strong>Techura Group</strong><br class="wide-break"> and Co-Founder of <strong>Flare Systems</strong>.</p>
+          <div class="actions">
+            <a class="button primary" href="#projects"> <svg class="icon" aria-hidden="true"><use href="#layers"/></svg>View projects </a>
+            <button class="button resume-button" popovertarget="resume"><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Résumé</button>
+            <div class="socials"> <a aria-label="GitHub" href="https://github.com/jvsh-exe" title="GitHub"><svg class="icon" aria-hidden="true"><use href="#github"/></svg></a> <a aria-label="Flare Systems on Discord" href="https://discord.gg/ENqF9NgKkF" title="Flare Systems on Discord"><svg class="icon" aria-hidden="true"><use href="#discord"/></svg></a> </div>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <p><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Perth, Western Australia <time id="perth-clock"></time></p>
+          <a href="#projects"><svg class="icon" aria-hidden="true"><use href="#mouse"/></svg>Scroll to explore</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap" id="main">
+      <!-- Project details are native popovers, opened by the whole cover or the story button. -->
+      <section aria-labelledby="project-title" class="projects" id="projects">
+        <div class="section-heading">
+          <h2 id="project-title">Selected projects</h2>
+          <fieldset class="filters work-filter">
+            <legend class="hidden">Filter projects</legend>
+            <input checked="" class="hidden" id="everything" name="collection" type="radio">
+            <label for="everything">All work</label>
+            <input class="hidden" id="systems" name="collection" type="radio">
+            <label for="systems">Systems</label>
+            <input class="hidden" id="software" name="collection" type="radio">
+            <label for="software">Software</label>
+          </fieldset>
+        </div>
+        <div class="project-grid">
+          <article class="project system">
+            <div class="cover"><img alt="Techura Group, infrastructure and IT operations" height="2160" src="assets/projects/thumbnails/techura.jpg" width="3840"></div>
+            <div class="project-heading">
+              <h3>Techura Group</h3>
+              <button aria-label="Read the Techura Group project story" class="story" popovertarget="techura" type="button"><span aria-hidden="true" class="plus"></span></button>
+            </div>
+            <p>Building the networks, identity services and support systems behind Techura’s day-to-day operations.</p>
+            <ul class="tags">
+              <li>IT infrastructure</li>
+              <li>Networking</li>
+              <li>Microsoft 365</li>
+            </ul>
+          </article>
+          <article class="project software">
+            <div class="cover"><img alt="Flare Systems, one dashboard for your Discord community" height="730" src="assets/projects/thumbnails/flare.webp" width="2155"></div>
+            <div class="project-heading">
+              <h3>Flare Systems</h3>
+              <button aria-label="Read the Flare Discord bot project story" class="story" popovertarget="flare" type="button"><span aria-hidden="true" class="plus"></span></button>
+            </div>
+            <p>Developing a Discord bot to bring moderation, server settings and automation together in one place.</p>
+            <ul class="tags">
+              <li>Discord API</li>
+              <li>Automation</li>
+              <li>In development</li>
+            </ul>
+          </article>
+          <article class="project system">
+            <div aria-hidden="true" class="cover voice-art">
+              <div class="waveform"></div>
+              <div class="art-label"><svg class="icon"><use href="#voice"/></svg>Voice services</div>
+            </div>
+            <div class="project-heading">
+              <h3>Business telephony</h3>
+              <button aria-label="Explore the phone menu demo" class="story" popovertarget="telephony"><span aria-hidden="true" class="plus"></span></button>
+            </div>
+            <p>Designing the recorded prompts and call routes people hear when they ring Techura. Try a sample call menu.</p>
+            <ul class="tags">
+              <li>FreePBX</li>
+              <li>VoIP</li>
+              <li>Call routing</li>
+            </ul>
+          </article>
+          <article class="project software">
+            <div aria-hidden="true" class="cover docs-art">
+              <div class="art-label"><svg class="icon"><use href="#book"/></svg>Knowledge Centre</div>
+            </div>
+            <div class="project-heading">
+              <h3>Staff knowledge centre</h3>
+              <button aria-label="Browse sample support guides" class="story" popovertarget="knowledge"><span aria-hidden="true" class="plus"></span></button>
+            </div>
+            <p>One place for staff to find support guides and company policies. Browse a few examples of the questions I write for.</p>
+            <ul class="tags">
+              <li>GitBook</li>
+              <li>IT support</li>
+              <li>Documentation</li>
+            </ul>
+          </article>
+          <article class="project software">
+            <div aria-hidden="true" class="cover project-art portfolio-art">
+              <div class="lens-art"></div>
+              <div class="art-label"><svg class="icon"><use href="#code"/></svg>jxsh portfolio</div>
+            </div>
+            <div class="project-heading">
+              <h3>Personal portfolio</h3>
+              <button aria-label="Explore Personal portfolio" class="story" popovertarget="portfolio" type="button"><span aria-hidden="true" class="plus"></span></button>
+            </div>
+            <p>Building this site with a printable résumé, project previews and a review process that keeps messages private.</p>
+            <ul class="tags">
+              <li>HTML & CSS</li>
+              <li>JavaScript</li>
+              <li>Cloudflare D1</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+      <section aria-labelledby="about-title" class="section about" id="about">
+        <h2 id="about-title">About me</h2>
+        <p class="lead">I’m jxsh. I build IT systems and Discord tools in Western Australia.</p>
+        <div class="bio-columns">
+          <div>
+            <p>I started by exploring how computers, networks and online communities work. What began as a personal interest in technology has developed into a passion for business, software development, infrastructure and leadership.</p>
+            <p>I founded Techura Group in April 2025, where I oversee business operations, strategic development, client relationships and technical infrastructure. My work involves networking, server administration, cloud services, cybersecurity, identity management and enterprise IT solutions.</p>
+            <p>I also co-founded Flare Systems, where I work as a web developer and member of the Core Team. We are developing an integrated Discord management platform focused on advanced moderation, automation and community management.</p>
+            <p>Outside of my businesses, I mentor young people through CoderDojo WA and Disruptive Force, helping them develop practical technology skills, explore programming and build confidence in their abilities.</p>
+          </div>
+          <div>
+            <p>I am also involved with GoSHackathon, supporting technology events, audiovisual operations, digital media and community engagement across Western Australia.</p>
+            <p>I have completed my Certificate III in Information Technology and will undertake a Certificate IV in Information Technology (Networking) at South Metropolitan TAFE in 2027, alongside my final year of secondary education.</p>
+            <p>I believe leadership is about taking responsibility, supporting others and creating opportunities for people to develop. I value collaboration, accountability, continuous improvement and learning through hands-on experience.</p>
+            <p>Looking ahead, I aim to pursue higher education, expand my businesses, strengthen my technical expertise and contribute to the growth of Australia's technology industry.</p>
+            <p>This portfolio brings together my projects, professional experience, qualifications and personal milestones, reflecting both what I have achieved and what I am working towards.</p>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="experience-title" class="section community" id="experience">
+        <div class="section-heading">
+          <h2 id="experience-title">My Experience</h2>
+          <fieldset class="filters experience">
+            <legend class="hidden">View experience by area</legend>
+            <input checked class="hidden" id="work" name="area" type="radio" aria-controls="work-roles">
+            <label for="work">Work</label>
+            <input class="hidden" id="mentor" name="area" type="radio" aria-controls="community-roles">
+            <label for="mentor">Community</label>
+            <input class="hidden" id="mod" name="area" type="radio" aria-controls="discord-roles">
+            <label for="mod">Discord</label>
+            <input class="hidden" id="study" name="area" type="radio" aria-controls="qualifications">
+            <label for="study">Education</label>
+          </fieldset>
+        </div>
+        <ul class="work-list role-list" id="work-roles" aria-label="Work">
+          <li>
+            <div>
+              <h3><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg>Techura Group</h3>
+              <p class="position">Founder &amp; Managing Director</p>
+              <p class="dates">April 2025 – present</p>
+              <p class="summary">I run Techura’s day-to-day operations and work with clients to plan IT projects. I manage servers, networks and Microsoft 365, set up secure remote access and write guides that help staff troubleshoot problems like a missing network drive.</p>
+              <button class="textlink" popovertarget="techura" type="button">Explore Techura’s infrastructure</button>
+            </div>
+            <div class="experience-video">
+              <figure class="project-video">
+                <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/techura.jpg" aria-label="Techura Group promotional video">
+                  <source src="assets/projects/videos/techura-promo.mp4" type="video/mp4">
+                </video>
+                <figcaption><strong>Techura Group</strong> <span>2027 promotional video</span></figcaption>
+              </figure>
+            </div>
+          </li>
+          <li>
+            <div>
+              <h3><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Flare Systems</h3>
+              <p class="position">Co-Founder, Web Developer, Core Team</p>
+              <p class="dates">December 2026 – present</p>
+              <p class="summary">I build and maintain the Flare website and help design our Discord bot. I work with the core team to decide which features to build, from assigning roles to routing reports to moderators.</p>
+              <button class="textlink" popovertarget="flare" type="button">Try the bot preview</button>
+            </div>
+            <div class="experience-video">
+              <figure class="project-video">
+                <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/flare.webp" aria-label="Flare Systems promotional video">
+                  <source src="assets/projects/videos/flare-teaser.mp4" type="video/mp4">
+                  <source src="assets/projects/videos/flare-systems-extended-discord.mp4" type="video/mp4">
+                </video>
+                <figcaption><strong>Flare Systems</strong> <span>2027 promotional video</span></figcaption>
+              </figure>
+            </div>
+          </li>
+        </ul>
+        <ul class="mentor-list role-list experience-grid" id="community-roles" aria-label="Community">
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#users"/></svg>CoderDojo WA</h3>
+            <p class="position">Youth Technology Mentor</p>
+            <p class="dates">January 2025 – present</p>
+            <p class="summary">I started as a junior mentor. Now I help primary and secondary students break coding problems into smaller steps and test their own solutions.</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#voice"/></svg>GoSHackathon</h3>
+            <p class="position">Events &amp; Community Engagement</p>
+            <p class="dates">January 2025 – present</p>
+            <p class="summary">I help run technology events in Western Australia, support the audiovisual crew and prepare digital media for the community.</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Disruptive Force</h3>
+            <p class="position">Technology Mentor</p>
+            <p class="summary">I help young people explore programming and turn their ideas into projects they can build themselves.</p>
+          </li>
+        </ul>
+        <div class="mod-list" id="discord-roles" role="region" aria-label="Discord staff and management experience">
+          <div class="staff-intro">
+            <div class="staff-profiles">
+              <div class="staff-profile">
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/customs/rose.webp" width="68" height="68" alt="" decoding="async"></span>
+                <div>
+                  <h3>Rose Customs</h3>
+                  <p class="position">Trial Oversight</p>
+                </div>
+              </div>
+              <div class="staff-profile">
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/communities/coave-systems.png" width="68" height="68" alt="" decoding="async"></span>
+                <div>
+                  <h3>Coave</h3>
+                  <p class="position">Operations Oversight</p>
+                </div>
+              </div>
+            </div>
+            <div class="staff-overview">
+              <h3>Overall Experience</h3>
+              <p class="summary">I’ve handled member reports as a moderator, investigated staff complaints in Internal Affairs and led a roleplay server as Director. I’ve also worked with developers, designers and support teams. When I handle a dispute, I listen to each side, apply the rules fairly and explain my decision.</p>
+            </div>
+          </div>
+          <div class="history-heading">
+            <h3 id="history-title">Previous Staff &amp; Management Experience</h3>
+            <button class="textlink" type="button" id="toggle-history" aria-controls="staff-history" hidden>Expand all</button>
+          </div>
+          <!-- Store staff logos in the relevant group under assets/experience/. -->
+          <div id="staff-history" role="group" aria-labelledby="history-title">
+            <details open>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/roleplay/newcastle.webp" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-name">Newcastle Roleplay</span>
+                <span class="staff-title">Deputy Director → Director</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>As Deputy Director and later Director, I ran day-to-day server operations, managed staff and coordinated departments. I made administrative decisions and helped staff apply community standards consistently.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/coral-coast.webp" width="44" height="44" alt=""></span>
+                <span class="staff-name">Coral Coast Roleplay</span>
+                <span class="staff-title">Senior Supervisor</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>I supervised moderators, helped train staff and took over cases that needed a senior decision. I also supported the management team with daily operations.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/down-under.png" width="44" height="44" alt="Down Under Roleplay"></span>
+                <span class="staff-name">Down Under Roleplay</span>
+                <span class="staff-title">Senior Moderator → Administrator → Supervisor → Management / Lead Manager</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>I started in moderation and moved through administration and supervision into management. As Lead Manager, I reviewed staff performance, resolved internal disputes, handled disciplinary matters and helped make operational decisions.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/byron-bay.png" width="44" height="44" alt="Byron Bay Roleplay"></span>
+                <span class="staff-name">Byron Bay Roleplay</span>
+                <span class="staff-title">Senior Management</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>I worked with the leadership team to supervise staff, manage community operations and decide how to apply server policies.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/clearwater.webp" width="44" height="44" alt=""></span>
+                <span class="staff-name">Clearwater Roleplay</span>
+                <span class="staff-title">Moderator</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p class="dates">Started late November / early December 2026</p>
+                <p>I helped members resolve disputes, responded to rule violations and worked with administrators on moderation cases. I enforced community guidelines to keep roleplay safe and professional.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img class="full-logo" src="assets/experience/roleplay/fort-worth.png" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-name">Fort Worth Roleplay</span>
+                <span class="staff-title">Junior Internal Affairs</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p class="dates">January 2026 - July 2026</p>
+                <p>I helped the Internal Affairs team assess complaints about departmental staff, review conduct and investigate whether staff had followed organisational policies.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/customs/velocity.png" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-name">Velocity Customs</span>
+                <span class="staff-title">Director of Technology, Development &amp; Creative Services</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>I led technical development and creative operations, coordinated development projects and supported the design teams. I also helped plan internal systems, set service standards across departments and improve how we served customers.</p>
+              </div>
+            </details>
+            <details>
+              <summary>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/communities/arifity.jpg" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-name">Arifity™</span>
+                <span class="staff-title">Human Resources</span>
+                <span class="plus" aria-hidden="true"></span>
+              </summary>
+              <div class="staff-body">
+                <p>In my role within Human Resources at Arifity™, I oversaw the staff team, managed support tickets and assisted with staff-related enquiries and concerns. I provided guidance to team members, supported internal communication and helped maintain a professional, organised and supportive working environment.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+        <ul class="study-list experience-grid" id="qualifications" aria-label="Education">
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Certificate III in Information Technology</h3>
+            <p>South Metropolitan TAFE · ICT30120</p>
+            <p>February 2025 – September 2026 · Completed</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#network"/></svg>Certificate IV in Information Technology (Networking)</h3>
+            <p>South Metropolitan TAFE · ICT40120</p>
+            <p>February 2027 · Enrolled</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#users"/></svg>Certificate I in Active Volunteering</h3>
+            <p>IVET Institute</p>
+            <p>February 2025 – October 2026 · Completed</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Year 12 &amp; ATAR</h3>
+            <p>Senior Secondary Education</p>
+            <p>Expected graduation · September 2027</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#layers"/></svg>Graphic Design Essentials</h3>
+            <p>Canva Design School · December 2026</p>
+            <p>Credential ID · c2fac2</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#code"/></svg>AI Essentials 2026</h3>
+            <p>Canva Design School · December 2026</p>
+            <p>Credential ID · e617ab</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#window"/></svg>Prepare to Use Generative AI at Work</h3>
+            <p>Microsoft Learn</p>
+            <p>Achievement badge · Earned in 2026</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Duke of Edinburgh’s Silver Award</h3>
+            <p>The Duke of Edinburgh’s International Award</p>
+            <p>Awarded November 2026</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Duke of Edinburgh’s Bronze Award</h3>
+            <p>The Duke of Edinburgh’s International Award</p>
+            <p>Awarded July 2026</p>
+          </li>
+          <li>
+            <h3><svg class="icon" aria-hidden="true"><use href="#users"/></svg>Certificate of Appreciation</h3>
+            <p>GoSHackathon · Peel GoSH 2026</p>
+            <p>Awarded August 2026</p>
+          </li>
+        </ul>
+      </section>
+      <section aria-labelledby="journey-title" class="section journey" id="timeline">
+        <div class="section-heading">
+          <h2 id="journey-title">My timeline</h2>
+          <fieldset class="filters">
+            <legend class="hidden">Show timeline entries</legend>
+            <input checked="" class="hidden" id="all" name="period" type="radio">
+            <label for="all">All</label>
+            <input class="hidden" id="past" name="period" type="radio">
+            <label for="past">Milestones</label>
+            <input class="hidden" id="future" name="period" type="radio">
+            <label for="future">Plans</label>
+          </fieldset>
+        </div>
+        <div class="milestones">
+          <h3 class="hidden">Milestones</h3>
+          <ol class="events">
+            <li>
+              <span class="when">2023</span>
+              <div>
+                <h4>Starting high school</h4>
+                <p>Began my secondary education in Year 7 before advancing to Year 8 within the same academic year. This milestone challenged me to adapt to a new learning environment, embrace greater responsibilities and develop my confidence and independence.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2024</span>
+              <div>
+                <h4>Finding my direction</h4>
+                <p>During Year 9, I began exploring my future career options and developing a clearer vision of my ambitions. My growing interest in technology, entrepreneurship and leadership encouraged me to pursue new challenges, develop practical skills and work towards establishing my own business.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">April 2025</span>
+              <div>
+                <h4>Founded Techura Group</h4>
+                <p>Established Techura Group, laying the foundations for an Australian technology company focused on digital solutions and IT infrastructure.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2025-Present</span>
+              <div>
+                <h4>Community Engagement & Mentoring</h4>
+                <p>Became involved in youth technology mentoring, community development and technology events through CoderDojo, Disruptive Force and GoSHackathon.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2025–2026</span>
+              <div>
+                <h4>From Junior Mentor to Mentor</h4>
+                <p>At CoderDojo WA I went from helping alongside other mentors to guiding students through their own coding projects.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">January 2026</span>
+              <div>
+                <h4>Junior Internal Affairs</h4>
+                <p>I joined the internal affairs team at Fort Worth Roleplay to help review staff conduct concerns.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <h4>Certificate III in Information Technology</h4>
+                <p>Completed ICT30120 Certificate III in Information Technology, strengthening my technical knowledge and practical IT capabilities.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <h4>Building Techura’s infrastructure</h4>
+                <p>I worked on network access, centralised file storage, containerised applications and an internal knowledge centre.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2026</span>
+              <div>
+                <h4>Community Engagement & Industry Leadership</h4>
+                <p> I represented the community at PCCI Leading the Futures and the Innovative Industries of the Future conference. These events provided valuable opportunities to engage with industry leaders, explore emerging technologies, discuss future workforce development, and contribute to conversations surrounding innovation, economic growth, and the future of Australian industries. </p>
+              </div>
+            </li>
+            <li>
+              <span class="when">Late Nov / early Dec 2026</span>
+              <div>
+                <h4>Clearwater Roleplay moderator</h4>
+                <p>I joined the moderation team to help members and handle reports in the community.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">December 2026</span>
+              <div>
+                <h4>Co-founded Flare Systems</h4>
+                <p>Co-founded a software development initiative focused on Discord automation, bot development and integrated community management solutions.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+        <div class="plans">
+          <h3>Looking ahead</h3>
+          <ol class="events">
+            <li>
+              <span class="when">January – February 2027</span>
+              <div>
+                <h4>Curtin University — Sri Lanka International Study Trip</h4>
+                <p>Travelling to Sri Lanka as part of a Curtin University international experience, exploring new cultures, gaining global perspectives, developing personal independence and broadening my academic and professional horizons.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">February 2027</span>
+              <div>
+                <h4>Year 12 and ATAR studies</h4>
+                <p>Commencing my final year of secondary education, pursuing ATAR studies alongside my professional commitments and further qualifications in information technology.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">February 2027</span>
+              <div>
+                <h4>Certificate IV in Information Technology</h4>
+                <p>I’m enrolled in ICT40120 at South Metropolitan TAFE for 2027. I’ll specialise in networking alongside Year 12.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">September 2027</span>
+              <div>
+                <h4>High school graduation</h4>
+                <p>Expected to graduate from high school in September 2027, marking the completion of my secondary education and the beginning of my next academic and professional chapter, with aspirations to pursue higher education and further develop my career in technology and business leadership.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">December 2027</span>
+              <div>
+                <h4>ATAR results</h4>
+                <p>Expected to receive my Australian Tertiary Admission Rank (ATAR), supporting future higher education and university pathways.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2028 and beyond</span>
+              <div>
+                <h4>Higher education and work</h4>
+                <p>Exploring higher education opportunities while continuing to grow my business ventures, advance my technical expertise and contribute to the Australian technology industry.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2030 and beyond</span>
+              <div>
+                <h4>My long-term goals</h4>
+                <p>As Techura Group and Flare Systems grow, I want to mentor young people on real projects, from setting up their first network to launching a Discord bot for their community.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section aria-labelledby="skills-title" class="section skills" id="skills">
+        <div class="section-heading">
+          <h2 id="skills-title">Skills & tools</h2>
+          <div class="search-tools"> <label class="search-field"><svg class="icon" aria-hidden="true"><use href="#find"/></svg><input aria-label="Search skills" id="skill-query" placeholder="Search skills" type="search"></label> <button class="minor" id="toggle-skills" type="button">Expand all</button> </div>
+        </div>
+        <p aria-live="polite" class="result" id="skill-result"></p>
+        <div class="groups">
+          <div>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#network"/></svg>IT infrastructure & networking<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Windows Server</li>
+                <li>Active Directory</li>
+                <li>DNS</li>
+                <li>DHCP</li>
+                <li>TCP/IP</li>
+                <li>IPv4 & IPv6</li>
+                <li>VPNs</li>
+                <li>SMB file sharing</li>
+                <li>Subnetting</li>
+                <li>Routing & switching</li>
+                <li>Network troubleshooting</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#code"/></svg>Software & web development<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Python</li>
+                <li>PowerShell</li>
+                <li>Node.js</li>
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>REST APIs</li>
+                <li>Responsive design</li>
+                <li>Debugging</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#cloud"/></svg>Cloud & virtualisation<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Docker</li>
+                <li>Docker Compose</li>
+                <li>VMware</li>
+                <li>Virtual machines</li>
+                <li>Linux</li>
+                <li>Cloud infrastructure</li>
+                <li>Virtual networking</li>
+                <li>Storage management</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#window"/></svg>Microsoft technologies<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Microsoft 365</li>
+                <li>Entra ID</li>
+                <li>Intune</li>
+                <li>Purview</li>
+                <li>Exchange Online</li>
+                <li>SharePoint</li>
+                <li>Teams</li>
+                <li>Windows 11 Enterprise</li>
+                <li>Microsoft Defender</li>
+                <li>Teams Admin</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#shield"/></svg>Cybersecurity & identity<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Access control</li>
+                <li>Zero trust</li>
+                <li>Multi-factor authentication</li>
+                <li>PKI</li>
+                <li>SSL/TLS</li>
+                <li>Endpoint security</li>
+                <li>DNS security</li>
+                <li>Secure remote access</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#server"/></svg>IT service management<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>GLPI</li>
+                <li>NetBox</li>
+                <li>Asset management</li>
+                <li>Technical support</li>
+                <li>Incident management</li>
+                <li>System monitoring</li>
+                <li>IT documentation</li>
+                <li>Backups</li>
+              </ul>
+            </details>
+          </div>
+          <div>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#layers"/></svg>Platforms & tools<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Portainer</li>
+                <li>Technitium DNS</li>
+                <li>Nginx Proxy Manager</li>
+                <li>Uptime Kuma</li>
+                <li>FreePBX</li>
+                <li>Tailscale</li>
+                <li>NetBird</li>
+                <li>Twingate</li>
+                <li>GitBook</li>
+                <li>Pi-hole</li>
+                <li>Dozzle</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#briefcase"/></svg>Business & leadership<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Business operations</li>
+                <li>Corporate governance</li>
+                <li>Strategy</li>
+                <li>Policy development</li>
+                <li>Team leadership</li>
+                <li>Stakeholder engagement</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#book"/></svg>Project & product management<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Project planning</li>
+                <li>Product development</li>
+                <li>Quality assurance</li>
+                <li>Requirements analysis</li>
+                <li>Product roadmaps</li>
+                <li>Technical writing</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#users"/></svg>Community & youth leadership<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Youth mentoring</li>
+                <li>Event operations</li>
+                <li>Community engagement</li>
+                <li>Technology education</li>
+                <li>Volunteer coordination</li>
+                <li>Conflict resolution</li>
+              </ul>
+            </details>
+            <details>
+              <summary><svg class="icon" aria-hidden="true"><use href="#discord"/></svg>Discord development & management<span aria-hidden="true" class="plus"></span></summary>
+              <ul class="tags">
+                <li>Discord.js</li>
+                <li>Discord API</li>
+                <li>Slash commands</li>
+                <li>Webhooks</li>
+                <li>Server configuration</li>
+                <li>Roles & permissions</li>
+                <li>Moderation</li>
+                <li>AutoMod</li>
+                <li>Ticket systems</li>
+                <li>Bot hosting</li>
+              </ul>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section aria-labelledby="reviews-title" class="section reviews" id="reviews">
+        <div class="section-heading">
+          <h2 id="reviews-title">Reviews</h2>
+          <button class="button" popovertarget="write-review" type="button"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg>Write a review</button>
+        </div>
+        <p class="review-lead" id="review-note">Worked with me on a project, at an event or in a Discord community? I’d love to hear how it went.</p>
+        <div aria-live="polite" id="review-feed"></div>
+        <button class="minor" hidden="" id="more-reviews" type="button">Show more reviews</button>
+      </section>
+      <section aria-labelledby="questions-title" class="section questions" id="questions">
+        <h2 id="questions-title">Common questions</h2>
+        <div class="faqs">
+          <details>
+            <summary>Can I try the Flare bot?<span aria-hidden="true" class="plus"></span></summary>
+            <p>Flare is still in development. Open the <button class="textlink" popovertarget="flare">bot preview</button> to try three example commands, or join the <a href="https://discord.gg/ENqF9NgKkF">Flare Discord</a> for updates.</p>
+          </details>
+          <details>
+            <summary>What opportunities are you interested in?<span aria-hidden="true" class="plus"></span></summary>
+            <p>I’m interested in IT support, networking, software projects and community events. Send a short description, the location or remote arrangements, and your preferred dates through the <a href="#connect">contact form</a>.</p>
+          </details>
+          <details>
+            <summary>Do you mentor young people?<span aria-hidden="true" class="plus"></span></summary>
+            <p>Yes. I mentor through CoderDojo WA and Disruptive Force. For events, I also help GoSHackathon with technical operations and community engagement.</p>
+          </details>
+          <details>
+            <summary>Where can I find your qualifications?<span aria-hidden="true" class="plus"></span></summary>
+            <p>My <button class="textlink" popovertarget="resume">résumé</button> lists my experience and qualifications. The <a href="#timeline">timeline</a> separates completed milestones from future plans.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer id="connect">
+      <div class="wrap">
+        <div class="contact-layout">
+          <div class="contact-copy">
+            <h2>Let’s connect<span>.</span></h2>
+            <p>For work, project ideas or events in WA, tell me what you’re planning and how I can help.</p>
+            <div class="link-row"> <a class="button primary" href="https://github.com/jvsh-exe"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub</a> <a class="button" href="https://discord.gg/ENqF9NgKkF"><svg class="icon" aria-hidden="true"><use href="#discord"/></svg>Flare Discord</a> </div>
+          </div>
+          <form action="https://jxsh-portfolio.boxylynx16.chatgpt.site/forms/send" class="portfolio-form" id="contact-form" method="post">
+            <input name="kind" type="hidden" value="message">
+            <div class="paired"> <label>Your name<input autocomplete="name" maxlength="60" name="name" required=""></label> <label>Reply email<input autocomplete="email" maxlength="254" name="email" required="" type="email"></label> </div>
+            <label>
+              Enquiry type
+              <select name="topic" required="">
+                <option value="">Select a topic</option>
+                <option>Work opportunity</option>
+                <option>IT infrastructure</option>
+                <option>Flare & Discord</option>
+                <option>Events & mentoring</option>
+                <option>Partnership</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>
+              Message
+              <textarea aria-describedby="message-hint" maxlength="2500" minlength="10" name="body" placeholder="What do you have in mind?" required="" rows="4"></textarea>
+            </label>
+            <small id="message-hint">10–2,500 characters. Please leave out passwords and sensitive information.</small>
+            <label aria-hidden="true" class="trap">Website<input autocomplete="off" name="website" tabindex="-1"></label>
+            <small>Your message goes straight to my private inbox. I’ll reply to the email you provide.</small>
+            <button class="button primary" type="submit">Send message</button>
+            <div aria-atomic="true" class="form-response" role="status"></div>
+          </form>
+        </div>
+        <nav aria-label="Business and community websites" class="affiliates"> <a href="https://techurasolutions.co">Techura Group</a> <a href="https://flaresystems.xyz/">Flare Systems</a> <a href="https://www.goshackathon.au/">GoSHackathon</a> <a href="https://www.disruptiveforce.org/">Disruptive Force</a> </nav>
+        <div class="signoff"> <span>© 2026 jxsh. All rights reserved.</span> <a href="#home">Back to top</a> </div>
+      </div>
+    </footer>
+    <!-- Individual stories. Native popovers close with Escape, a click outside or the close button. -->
+    <article aria-labelledby="techura-title" class="case" id="techura" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="techura-title">Techura Group</h2>
+        <button aria-label="Close Techura story" autofocus="" popovertarget="techura" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Founder & Managing Director · April 2025–present</p>
+        <div class="experience-video">
+          <figure class="project-video">
+            <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/techura.jpg" aria-label="Techura Group promotional video">
+              <source src="assets/projects/videos/techura-promo.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Techura Group</strong> <span>Promotional video</span></figcaption>
+          </figure>
+        </div>
+        <h3>Building the systems behind Techura</h3>
+        <p>When I started Techura, I had to answer a few everyday questions. How would someone access shared files from home? How would I know when a service stopped working? Where could staff find help?</p>
+        <div class="preview-block system-map">
+          <h3>Inside the setup</h3>
+          <p>A simplified view of the services I work with.</p>
+          <dl>
+            <dt>Identity</dt>
+            <dd>Entra ID and Microsoft 365</dd>
+            <dt>Networking</dt>
+            <dd>Technitium DNS and remote access</dd>
+            <dt>Applications</dt>
+            <dd>Docker and Portainer</dd>
+            <dt>Operations</dt>
+            <dd>GLPI, Uptime Kuma and NetBox</dd>
+          </dl>
+        </div>
+        <h3>Access and shared services</h3>
+        <p>I’ve worked on central file storage, DNS and remote access. I use Microsoft 365 and Entra ID to manage identities, and PowerShell to automate recurring administration tasks.</p>
+        <h3>Keeping track of the environment</h3>
+        <p>I run services in Docker and use tools such as Portainer, Uptime Kuma and GLPI to manage containers, check service availability and keep an IT asset register. I’ve also worked on call routing and voice menus in FreePBX.</p>
+        <h3>Making support easier</h3>
+        <p>I put troubleshooting steps and internal policies into a staff knowledge centre. It gives people a starting point for everyday issues such as connecting to a network drive or resolving a DNS problem.</p>
+        <p>Next, I want to expand virtualisation and improve how I test recovery when services go offline.</p>
+        <div class="link-row"><a class="button primary" href="https://techurasolutions.co"><svg class="icon" aria-hidden="true"><use href="#globe"/></svg>Visit Techura Group</a></div>
+      </div>
+    </article>
+    <article aria-labelledby="flare-title" class="case" id="flare" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="flare-title">Flare Systems</h2>
+        <button aria-label="Close Flare story" autofocus="" popovertarget="flare" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Co-Founder · December 2026–present</p>
+        <div class="experience-video">
+          <figure class="project-video">
+            <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/flare.webp" aria-label="Flare Systems promotional video">
+              <source src="assets/projects/videos/flare-teaser.mp4" type="video/mp4">
+              <source src="assets/projects/videos/flare-systems-extended-discord.mp4" type="video/mp4">
+            </video>
+            <figcaption><strong>Flare Systems</strong> <span>Promotional video</span></figcaption>
+          </figure>
+        </div>
+        <h3>Flare, a Discord bot in development</h3>
+        <p>Managing a Discord server can mean jumping between bots to set permissions, handle reports and keep track of moderation. I co-founded Flare Systems to make that work easier for community teams.</p>
+        <div class="preview-block">
+          <h3>Bot concept preview</h3>
+          <p>Choose a sample command to see the kind of reply we’re designing.</p>
+          <div aria-label="Example commands" class="commands"> <button aria-pressed="true" data-cmd="welcome" type="button">/welcome</button> <button aria-pressed="false" data-cmd="roles" type="button">/roles</button> <button aria-pressed="false" data-cmd="report" type="button">/report</button> </div>
+          <div class="chat-preview">
+            <svg class="icon" aria-hidden="true"><use href="#discord"/></svg>
+            <div>
+              <strong>Flare</strong>
+              <p aria-live="polite" id="bot-result">Welcome to the server! Start in #rules, then introduce yourself in #lobby.</p>
+            </div>
+          </div>
+        </div>
+        <h3>What we’re building</h3>
+        <p>We’re working towards one dashboard where moderators can configure rules, automate routine tasks and manage how their server responds to incidents.</p>
+        <h3>My role</h3>
+        <p>As Co-Founder, Web Developer and a member of the Core Team, I help lead Flare Systems’ development, build and maintain its website, and design moderation tools and automated workflows for our Discord bot. I also contribute to product strategy, feature planning and community growth, with a focus on reliable tools, clear permissions and staff accountability.</p>
+        <p>Join the Flare community to follow development and tell us which tasks take the most time on your server.</p>
+        <div class="link-row"> <a class="button primary" href="https://discord.gg/ENqF9NgKkF"><svg class="icon" aria-hidden="true"><use href="#discord"/></svg>Join the Discord</a> <a class="button" href="https://flaresystems.xyz/">Visit Flare Systems</a> </div>
+      </div>
+    </article>
+
+    <article aria-labelledby="telephony-title" class="case" id="telephony" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="telephony-title">Business telephony</h2>
+        <button aria-label="Close Business telephony" autofocus="" popovertarget="telephony" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Techura Group · FreePBX</p>
+        <h3>Making a phone menu easier to follow</h3>
+        <p>I worked on the greetings, queues and transfer prompts in Techura’s phone system. A caller needs to know who they’re reaching, which key to use and what happens if the team is away.</p>
+        <div class="preview-block">
+          <h3>Try the call flow</h3>
+          <p>This interactive example stays in your browser. It doesn’t make a phone call.</p>
+          <div aria-live="polite" id="call-flow">
+            <p id="call-state">Welcome to Techura. Which team would you like to reach?</p>
+            <div class="link-row" id="call-choices"></div>
+          </div>
+        </div>
+        <h3>How the routing works</h3>
+        <p>A voice menu turns each key press into a route. The phone system checks the destination and sends the caller to a queue, a transfer message or an after-hours recording. I write each prompt to explain the next step.</p>
+      </div>
+    </article>
+
+    <article aria-labelledby="knowledge-title" class="case" id="knowledge" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="knowledge-title">Staff knowledge centre</h2>
+        <button aria-label="Close Staff knowledge centre" autofocus="" popovertarget="knowledge" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Techura Group · Documentation</p>
+        <h3>Writing for the person who needs help</h3>
+        <p>I organise the Techura staff knowledge centre around real support questions. Each article explains what to try first and when to ask for help.</p>
+        <div class="preview-block guides">
+          <h3>Sample guides</h3>
+          <p>These public examples leave out internal company details.</p>
+          <label class="search-field"><svg class="icon" aria-hidden="true"><use href="#find"/></svg><input aria-label="Find a guide" id="guide-query" placeholder="Find a guide" type="search"></label>
+          <details>
+            <summary>A shared drive is missing<span aria-hidden="true" class="plus"></span></summary>
+            <p>Check you’re connected to the right network or remote access service. Open File Explorer and look under This PC. If the drive is missing, tell support which drive you expected to see and the exact error.</p>
+          </details>
+          <details>
+            <summary>A website won’t load<span aria-hidden="true" class="plus"></span></summary>
+            <p>Check whether another website opens. Try the affected site in a private window and note any error code. If it’s an internal site, check your work network connection.</p>
+          </details>
+          <details>
+            <summary>I can’t sign in to Microsoft 365<span aria-hidden="true" class="plus"></span></summary>
+            <p>Check which account is selected in the browser. If you have both a personal and work account, choose the work account for company services. Give support the sign-in error code if it persists.</p>
+          </details>
+          <details>
+            <summary>How do I report an IT issue?<span aria-hidden="true" class="plus"></span></summary>
+            <p>Include the device name, the time, the steps you took and what you expected. Remove passwords and personal data from any screenshots before sending them to support.</p>
+          </details>
+          <details>
+            <summary>Which Windows version am I running?<span aria-hidden="true" class="plus"></span></summary>
+            <p>Press Windows + R, enter winver and press Enter. The window lists the Windows edition, version and build number.</p>
+          </details>
+          <p hidden="" id="guide-empty" role="status">No matching guides. Try “drive” or “Windows”.</p>
+        </div>
+      </div>
+    </article>
+
+    <article aria-labelledby="inventory-title" class="case" id="inventory" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="inventory-title">IT asset register</h2>
+        <button aria-label="Close IT asset register" autofocus="" popovertarget="inventory" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Techura Group · IT operations</p>
+        <h3>Which device needs support?</h3>
+        <p>When someone asks for help, a device record can tell me what they’re using and what to check first. I use GLPI to organise equipment records and keep track of where devices belong.</p>
+        <div class="preview-block walkthrough">
+          <h3>Look up a sample device</h3>
+          <p>Choose an example to see the information that would help with a support request.</p>
+          <div aria-label="Look up a sample device" class="commands" role="group"> <button aria-controls="inventory-sample-0" aria-pressed="true" type="button">Laptop</button> <button aria-controls="inventory-sample-1" aria-pressed="false" type="button">Switch</button> <button aria-controls="inventory-sample-2" aria-pressed="false" type="button">Monitor</button> </div>
+          <div aria-live="polite" class="choices">
+            <div id="inventory-sample-0">
+              <h4>Portable workstation</h4>
+              <p>In use · Windows 11. For a display issue, check whether it happens on the built-in screen or an external monitor.</p>
+            </div>
+            <div hidden="" id="inventory-sample-1">
+              <h4>Network switch</h4>
+              <p>In service · Networking. For a lost connection, check whether one desk or the whole room is affected.</p>
+            </div>
+            <div hidden="" id="inventory-sample-2">
+              <h4>Spare display</h4>
+              <p>In storage · Peripheral. Before issuing the display, confirm the connector type and update its assigned location.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article aria-labelledby="uptime-title" class="case" id="uptime" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="uptime-title">Service monitoring</h2>
+        <button aria-label="Close Service monitoring" autofocus="" popovertarget="uptime" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Techura Group · Infrastructure</p>
+        <h3>When did the problem start?</h3>
+        <p>I use Uptime Kuma to keep an eye on services. When something goes offline, the first useful detail is often the time of the last successful check. I compare that with recent changes and application logs.</p>
+        <div class="preview-block walkthrough">
+          <h3>Read a sample incident</h3>
+          <p>Follow a fictional interruption to a staff site. These readings are illustrative.</p>
+          <div aria-label="Read a sample incident" class="commands" role="group"> <button aria-controls="uptime-sample-0" aria-pressed="true" type="button">09:00</button> <button aria-controls="uptime-sample-1" aria-pressed="false" type="button">09:05</button> <button aria-controls="uptime-sample-2" aria-pressed="false" type="button">09:10</button> </div>
+          <div aria-live="polite" class="choices">
+            <div id="uptime-sample-0">
+              <h4>Available · 85 ms</h4>
+              <p>The site responds normally. This gives me a starting point for comparing later checks.</p>
+            </div>
+            <div hidden="" id="uptime-sample-1">
+              <h4>No response</h4>
+              <p>The check times out. I’d compare the other service checks before looking at the affected application’s logs.</p>
+            </div>
+            <div hidden="" id="uptime-sample-2">
+              <h4>Recovered · 92 ms</h4>
+              <p>The site responds again. I’d confirm that staff can open it and record the gap in availability.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article aria-labelledby="drives-title" class="case" id="drives" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="drives-title">Shared drives & remote access</h2>
+        <button aria-label="Close Shared drives & remote access" autofocus="" popovertarget="drives" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Techura Group · File services</p>
+        <h3>Where should this file go?</h3>
+        <p>I work with shared storage, drive mapping and remote access. Separating personal working files from team resources helps people find the right folder and makes it easier to explain who needs access.</p>
+        <div class="preview-block walkthrough">
+          <h3>Choose a sample file</h3>
+          <p>See how I’d organise three common types of work. These examples use fictional folders.</p>
+          <div aria-label="Choose a sample file" class="commands" role="group"> <button aria-controls="drives-sample-0" aria-pressed="true" type="button">Draft notes</button> <button aria-controls="drives-sample-1" aria-pressed="false" type="button">Team guide</button> <button aria-controls="drives-sample-2" aria-pressed="false" type="button">Past project</button> </div>
+          <div aria-live="polite" class="choices">
+            <div id="drives-sample-0">
+              <h4>Personal folder</h4>
+              <p>Keep rough notes in a personal workspace until the other people on the project need them.</p>
+            </div>
+            <div hidden="" id="drives-sample-1">
+              <h4>Shared team folder</h4>
+              <p>Put the current version where the whole team can read it. Give editing rights to the people maintaining the guide.</p>
+            </div>
+            <div hidden="" id="drives-sample-2">
+              <h4>Project archive</h4>
+              <p>Move the final files into an archive so the current working folder stays focused on active work.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article aria-labelledby="portfolio-title" class="case" id="portfolio" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="portfolio-title">Personal portfolio</h2>
+        <button aria-label="Close Personal portfolio" autofocus="" popovertarget="portfolio" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <p class="role">Personal project · Web development · HTML5 · CSS · JS</p>
+        <h3>What happens after you press send?</h3>
+        <p>I built the portfolio to show how my projects work. The previews run in your browser. The live site also stores contact messages and reviews separately so I can reply to enquiries and check reviews before they appear.</p>
+        <div class="preview-block walkthrough">
+          <h3>Follow a sample submission</h3>
+          <p>Choose a route to see where a submission goes. This example sends nothing.</p>
+          <div aria-label="Follow a sample submission" class="commands" role="group"> <button aria-controls="portfolio-sample-0" aria-pressed="true" type="button">Enquiry</button> <button aria-controls="portfolio-sample-1" aria-pressed="false" type="button">Review</button> <button aria-controls="portfolio-sample-2" aria-pressed="false" type="button">Approved review</button> </div>
+          <div aria-live="polite" class="choices">
+            <div id="portfolio-sample-0">
+              <h4>Private message</h4>
+              <p>A visitor sends a project idea and a reply address. I can read it in my inbox and reply directly. It stays private.</p>
+            </div>
+            <div hidden="" id="portfolio-sample-1">
+              <h4>Waiting for approval</h4>
+              <p>A visitor agrees to share their feedback. I can review it before it appears on the portfolio.</p>
+            </div>
+            <div hidden="" id="portfolio-sample-2">
+              <h4>Visible on the portfolio</h4>
+              <p>The review appears with the chosen display name, topic and any rating or picture the reviewer included.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </article>
+    
+    <article aria-labelledby="resume-title" class="case cv" id="resume" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="resume-title">Résumé</h2>
+        <button aria-label="Close Résumé" autofocus="" popovertarget="resume" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <div class="cv-heading">
+          <h3>jxsh</h3>
+          <p>Perth, Western Australia · <a href="https://github.com/jvsh-exe">GitHub</a></p>
+        </div>
+        <div class="cv-actions"> <a class="button primary" download="jxsh-resume.pdf" href="assets/documents/resume/jxsh-resume.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download PDF</a> <button class="button" id="print-resume" type="button"><svg class="icon" aria-hidden="true"><use href="#print"/></svg>Print</button> </div>
+        <h3>Professional summary</h3>
+        <p>I run Techura Group in Western Australia, build Discord tools at Flare Systems and mentor young coders. I’ve completed a Certificate III in IT and enrolled in the Certificate IV in Information Technology (Networking) for 2027.</p>
+        <h3>Experience</h3>
+        <h4>Techura Group</h4>
+        <p class="job">Founder & Managing Director</p>
+        <p class="job-date">April 2025 – present</p>
+        <ul>
+          <li>Manage network and cloud projects, coordinate client work and document support procedures.</li>
+        </ul>
+        <h4>Flare Systems</h4>
+        <p class="job">Co-Founder</p>
+        <p class="job-date">December 2026 – present</p>
+        <ul>
+          <li>Design moderation and automation features for a Discord bot in development.</li>
+        </ul>
+        <h4>CoderDojo WA</h4>
+        <p class="job">Youth Technology Mentor</p>
+        <p class="job-date">January 2025 – present</p>
+        <ul>
+          <li>Help primary and secondary students plan coding projects and troubleshoot their programs.</li>
+        </ul>
+        <h4>GoSHackathon</h4>
+        <p class="job">Events & Community Engagement</p>
+        <p class="job-date">January 2025 – present</p>
+        <ul>
+          <li>Support event operations, audiovisual equipment, digital media and community engagement.</li>
+        </ul>
+        <h4>Clearwater Roleplay</h4>
+        <p class="job">Moderator</p>
+        <p class="job-date">Started late November / early December 2026</p>
+        <ul>
+          <li>Helped members, handled reports and applied the community rules.</li>
+        </ul>
+        <h3>Education & qualifications</h3>
+        <dl class="study-record">
+          <div>
+            <dt>Certificate IV in Information Technology (Networking)</dt>
+            <dd>South Metropolitan TAFE · ICT40120 · Enrolled for 2027</dd>
+          </div>
+          <div>
+            <dt>Certificate III in Information Technology</dt>
+            <dd>South Metropolitan TAFE · ICT30120 · 2025 – 2026</dd>
+          </div>
+          <div>
+            <dt>Certificate I in Active Volunteering</dt>
+            <dd>IVET · 2026</dd>
+          </div>
+          <div>
+            <dt>Secondary education</dt>
+            <dd>Year 12 and ATAR studies in 2027 · Graduation expected September 2027</dd>
+          </div>
+        </dl>
+        <h3>Awards</h3>
+        <p>The Duke of Edinburgh’s International Award · Silver in 2026 and Bronze in 2026</p>
+        <h3>Skills</h3>
+        <p><strong>Technical</strong> · IT support, systems administration, networking, cloud services, website management, cybersecurity awareness and software development.</p>
+        <p><strong>Professional</strong> · Project planning, business operations, documentation, client communication, teamwork and stakeholder collaboration.</p>
+      </div>
+    </article>
+    <article aria-labelledby="write-review-title" class="case" id="write-review" popover="" role="dialog">
+      <div class="case-heading">
+        <h2 id="write-review-title">Write a review</h2>
+        <button aria-label="Close Write a review" autofocus="" popovertarget="write-review" popovertargetaction="hide" type="button"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+      </div>
+      <div class="case-body">
+        <form class="portfolio-form" id="review-form" method="post">
+          <p>Share your own experience. I read each review before it appears here.</p>
+          <div class="paired"> <label>Display name<input autocomplete="name" maxlength="60" name="name" required=""></label> <label>What did we work on?<input maxlength="85" name="topic" placeholder="Project or role" required=""></label> </div>
+          <label>
+            Your review
+            <textarea maxlength="900" minlength="10" name="body" placeholder="What was it like working together?" required="" rows="4"></textarea>
+          </label>
+          <fieldset class="rating">
+            <legend>Rating <span>(optional)</span></legend>
+            <div class="star-options"> <input checked="" class="hidden" id="no-stars" name="stars" type="radio" value="0"><label for="no-stars">No rating</label> <input class="hidden" id="stars-1" name="stars" type="radio" value="1"><label for="stars-1"><span class="hidden">1 star</span><span aria-hidden="true">★</span></label> <input class="hidden" id="stars-2" name="stars" type="radio" value="2"><label for="stars-2"><span class="hidden">2 stars</span><span aria-hidden="true">★</span></label> <input class="hidden" id="stars-3" name="stars" type="radio" value="3"><label for="stars-3"><span class="hidden">3 stars</span><span aria-hidden="true">★</span></label> <input class="hidden" id="stars-4" name="stars" type="radio" value="4"><label for="stars-4"><span class="hidden">4 stars</span><span aria-hidden="true">★</span></label> <input class="hidden" id="stars-5" name="stars" type="radio" value="5"><label for="stars-5"><span class="hidden">5 stars</span><span aria-hidden="true">★</span></label> </div>
+          </fieldset>
+          <label>Your photo (optional)<input accept="image/jpeg,image/png,image/webp" name="photo" type="file"><small>JPEG, PNG or WebP, up to 3 MB.</small></label>
+          <label class="consent"><input name="consent" required="" type="checkbox"><span>I give jxsh permission to publish this review with my display name, project and any rating or photo I include.</span></label>
+          <label aria-hidden="true" class="trap">Website<input autocomplete="off" name="website" tabindex="-1"></label>
+          <button class="button primary" disabled="" type="submit">Submit for review</button>
+          <div aria-atomic="true" class="form-response" role="status"></div>
+        </form>
+      </div>
+    </article>
+    <script>
+      (() => {
+        const history = document.getElementById('staff-history');
+        const entries = Array.from(history.querySelectorAll('details'));
+        const toggle = document.getElementById('toggle-history');
+        const allOpen = () => entries.every(entry => entry.open);
+
+        function updateToggle() {
+          toggle.textContent = allOpen() ? 'Collapse all' : 'Expand all';
+        }
+
+        toggle.addEventListener('click', () => {
+          const expand = !allOpen();
+          entries.forEach(entry => { entry.open = expand; });
+          updateToggle();
+        });
+        entries.forEach(entry => entry.addEventListener('toggle', updateToggle));
+        updateToggle();
+        toggle.hidden = false;
+
+        function showDiscordRoles() {
+          if (location.hash !== '#discord-roles') return;
+          const filter = document.getElementById('mod');
+          if (!filter.checked) filter.click();
+          document.getElementById('experience').scrollIntoView({behavior: 'instant'});
+        }
+        window.addEventListener('hashchange', showDiscordRoles);
+        window.addEventListener('load', showDiscordRoles, {once: true});
+      })();
+    </script>
+  
+  </body>
+</html>

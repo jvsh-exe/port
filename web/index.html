@@ -10,9 +10,9 @@
     <meta content="jxsh - 1583537522330574879" property="og:title">
     <meta content="IT infrastructure, Discord development and youth mentoring in Western Australia." property="og:description">
     <meta content="website" property="og:type">
-    <link href="assets/icon.svg" rel="icon" type="image/svg+xml">
-    <link as="image" href="assets/photos/TECHURA-Wallpaper-Desktop-3840x2160-001.webp" rel="preload">
-    <link as="font" crossorigin="" href="assets/inter.woff2" rel="preload" type="font/woff2">
+    <link href="assets/branding/favicon/icon.svg" rel="icon" type="image/svg+xml">
+    <link as="image" href="assets/branding/backgrounds/techura-wallpaper.png" rel="preload">
+    <link as="font" crossorigin="" href="assets/fonts/inter.woff2" rel="preload" type="font/woff2">
     <!-- Discord Embed -->
     <meta property="og:title" content="🥂 jxsh">
     <meta property="og:description" content="IT Infrastructure • Discord Development • Entrepreneurship">
@@ -21,7 +21,7 @@
     <meta property="og:image" content="https://api.lanyard.rest/1583537522330574879.png">
     <meta property="og:site_name" content="jxsh | Portfolio">
     <meta name="theme-color" content="#5865F2">
-    <link as="font" crossorigin href="assets/fonts/GreatVibes-Regular.ttf" rel="preload" type="font/ttf">
+    <link as="font" crossorigin href="assets/fonts/great-vibes-regular.ttf" rel="preload" type="font/ttf">
     <link href="styles.css" rel="stylesheet">
     <script defer="" src="portfolio.js"></script>
   <style>
@@ -265,7 +265,7 @@
         </div>
         <div class="project-grid">
           <article class="project system">
-            <div class="cover"><img alt="Techura Group, infrastructure and IT operations" height="941" src="assets/techura.webp" width="1672"></div>
+            <div class="cover"><img alt="Techura Group, infrastructure and IT operations" height="2160" src="assets/projects/thumbnails/techura.jpg" width="3840"></div>
             <div class="project-heading">
               <h3>Techura Group</h3>
               <button aria-label="Read the Techura Group project story" class="story" popovertarget="techura" type="button"><span aria-hidden="true" class="plus"></span></button>
@@ -278,7 +278,7 @@
             </ul>
           </article>
           <article class="project software">
-            <div class="cover"><img alt="Flare Systems, one dashboard for your Discord community" height="730" src="assets/flare.webp" width="2155"></div>
+            <div class="cover"><img alt="Flare Systems, one dashboard for your Discord community" height="730" src="assets/projects/thumbnails/flare.webp" width="2155"></div>
             <div class="project-heading">
               <h3>Flare Systems</h3>
               <button aria-label="Read the Flare Discord bot project story" class="story" popovertarget="flare" type="button"><span aria-hidden="true" class="plus"></span></button>
@@ -384,7 +384,9 @@
             </div>
             <div class="experience-video">
               <figure class="project-video">
-                <video controls playsinline preload="metadata" poster="assets/photos/techura.webp" aria-label="Techura Group promotional video"><source src="assets/videos/techura-promo.mp4" type="video/mp4"></video>
+                <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/techura.jpg" aria-label="Techura Group promotional video">
+                  <source src="assets/projects/videos/techura-promo.mp4" type="video/mp4">
+                </video>
                 <figcaption><strong>Techura Group</strong> <span>2027 promotional video</span></figcaption>
               </figure>
             </div>
@@ -399,7 +401,10 @@
             </div>
             <div class="experience-video">
               <figure class="project-video">
-                <video controls playsinline preload="metadata" poster="assets/photos/flare.webp" aria-label="Flare Systems promotional video"><source src="assets/flare-teaser.mp4" type="video/mp4"><source src="assets/flare-teaser.mp4" type="video/mp4"></video>
+                <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/flare.webp" aria-label="Flare Systems promotional video">
+                  <source src="assets/projects/videos/flare-teaser.mp4" type="video/mp4">
+                  <source src="assets/projects/videos/flare-systems-extended-discord.mp4" type="video/mp4">
+                </video>
                 <figcaption><strong>Flare Systems</strong> <span>2027 promotional video</span></figcaption>
               </figure>
             </div>
@@ -428,14 +433,14 @@
           <div class="staff-intro">
             <div class="staff-profiles">
               <div class="staff-profile">
-                <span class="staff-icon" aria-hidden="true"><img src="assets/logos/rose-customs.webp" width="68" height="68" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/customs/rose.webp" width="68" height="68" alt="" decoding="async"></span>
                 <div>
                   <h3>Rose Customs</h3>
                   <p class="position">Trial Oversight</p>
                 </div>
               </div>
               <div class="staff-profile">
-                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/logoscoave.png" width="68" height="68" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/communities/coave-systems.png" width="68" height="68" alt="" decoding="async"></span>
                 <div>
                   <h3>Coave</h3>
                   <p class="position">Operations Oversight</p>
@@ -451,11 +456,11 @@
             <h3 id="history-title">Previous Staff &amp; Management Experience</h3>
             <button class="textlink" type="button" id="toggle-history" aria-controls="staff-history" hidden>Expand all</button>
           </div>
-          <!-- To use a custom logo, replace the SVG inside its staff-icon with <img src="assets/example.png" alt="">. -->
+          <!-- Store staff logos in the relevant group under assets/experience/. -->
           <div id="staff-history" role="group" aria-labelledby="history-title">
             <details open>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/logos/newcastle.webp" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/roleplay/newcastle.webp" width="44" height="44" alt="" decoding="async"></span>
                 <span class="staff-name">Newcastle Roleplay</span>
                 <span class="staff-title">Deputy Director → Director</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -466,7 +471,7 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img src="assets/logos/CoralCoastRoleplay.webp" width="44" height="44" alt=""></span>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/coral-coast.webp" width="44" height="44" alt=""></span>
                 <span class="staff-name">Coral Coast Roleplay</span>
                 <span class="staff-title">Senior Supervisor</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -477,7 +482,7 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img src="assets/logos/DownUnderRoleplay.png" width="44" height="44" alt="Down Under Roleplay"></span>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/down-under.png" width="44" height="44" alt="Down Under Roleplay"></span>
                 <span class="staff-name">Down Under Roleplay</span>
                 <span class="staff-title">Senior Moderator → Administrator → Supervisor → Management / Lead Manager</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -488,7 +493,7 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img src="assets/logos/ByronBayLogo.png" width="44" height="44" alt="Byron Bay Roleplay"></span>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/byron-bay.png" width="44" height="44" alt="Byron Bay Roleplay"></span>
                 <span class="staff-name">Byron Bay Roleplay</span>
                 <span class="staff-title">Senior Management</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -499,7 +504,7 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img src="assets/logos/ClearwaterRoleplay.webp" width="44" height="44" alt=""></span>
+                <span class="staff-icon" aria-hidden="true"><img src="assets/experience/roleplay/clearwater.webp" width="44" height="44" alt=""></span>
                 <span class="staff-name">Clearwater Roleplay</span>
                 <span class="staff-title">Moderator</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -511,7 +516,7 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img class="full-logo" src="assets/logos/fort-worth.png" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img class="full-logo" src="assets/experience/roleplay/fort-worth.png" width="44" height="44" alt="" decoding="async"></span>
                 <span class="staff-name">Fort Worth Roleplay</span>
                 <span class="staff-title">Junior Internal Affairs</span>
                 <span class="plus" aria-hidden="true"></span>
@@ -523,24 +528,24 @@
             </details>
             <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/logos/velocity-customs.png" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/customs/velocity.png" width="44" height="44" alt="" decoding="async"></span>
                 <span class="staff-name">Velocity Customs</span>
                 <span class="staff-title">Director of Technology, Development &amp; Creative Services</span>
                 <span class="plus" aria-hidden="true"></span>
               </summary>
-              <details>
+              <div class="staff-body">
+                <p>I led technical development and creative operations, coordinated development projects and supported the design teams. I also helped plan internal systems, set service standards across departments and improve how we served customers.</p>
+              </div>
+            </details>
+            <details>
               <summary>
-                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/logos/arifity_logo.jpg" width="44" height="44" alt="" decoding="async"></span>
+                <span class="staff-icon" aria-hidden="true"><img class="inset-logo" src="assets/experience/communities/arifity.jpg" width="44" height="44" alt="" decoding="async"></span>
                 <span class="staff-name">Arifity™</span>
                 <span class="staff-title">Human Resources</span>
                 <span class="plus" aria-hidden="true"></span>
               </summary>
               <div class="staff-body">
-                <p>In my role within Human Resources at Arifity™, I oversaw the staff team, managed support tickets and assisted with staff-related enquiries and concerns. I provided guidance to team members, supported internal communication and helped maintain a professional, organised and supportive working environment</p>
-              </div>
-            </details>
-              <div class="staff-body">
-                <p>I led technical development and creative operations, coordinated development projects and supported the design teams. I also helped plan internal systems, set service standards across departments and improve how we served customers.</p>
+                <p>In my role within Human Resources at Arifity™, I oversaw the staff team, managed support tickets and assisted with staff-related enquiries and concerns. I provided guidance to team members, supported internal communication and helped maintain a professional, organised and supportive working environment.</p>
               </div>
             </details>
           </div>
@@ -990,7 +995,9 @@
         <p class="role">Founder & Managing Director · April 2025–present</p>
         <div class="experience-video">
           <figure class="project-video">
-            <video controls playsinline preload="metadata" poster="assets/techura.webp" aria-label="Techura Group promotional video"><source src="assets/techura-promo.mp4" type="video/mp4"></video>
+            <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/techura.jpg" aria-label="Techura Group promotional video">
+              <source src="assets/projects/videos/techura-promo.mp4" type="video/mp4">
+            </video>
             <figcaption><strong>Techura Group</strong> <span>Promotional video</span></figcaption>
           </figure>
         </div>
@@ -1029,7 +1036,10 @@
         <p class="role">Co-Founder · December 2026–present</p>
         <div class="experience-video">
           <figure class="project-video">
-            <video controls playsinline preload="metadata" poster="assets/flare.webp" aria-label="Flare Systems promotional video"><source src="assets/flare-teaser.mp4" type="video/mp4"><source src="assets/flare-teaser.mp4" type="video/mp4"></video>
+            <video controls playsinline preload="metadata" poster="assets/projects/thumbnails/flare.webp" aria-label="Flare Systems promotional video">
+              <source src="assets/projects/videos/flare-teaser.mp4" type="video/mp4">
+              <source src="assets/projects/videos/flare-systems-extended-discord.mp4" type="video/mp4">
+            </video>
             <figcaption><strong>Flare Systems</strong> <span>Promotional video</span></figcaption>
           </figure>
         </div>
@@ -1250,7 +1260,7 @@
           <h3>jxsh</h3>
           <p>Perth, Western Australia · <a href="https://github.com/jvsh-exe">GitHub</a></p>
         </div>
-        <div class="cv-actions"> <a class="button primary" download="jxsh-1583537522330574879-Resume.pdf" href="assets/jxsh-1583537522330574879-Resume.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download PDF</a> <button class="button" id="print-resume" type="button"><svg class="icon" aria-hidden="true"><use href="#print"/></svg>Print</button> </div>
+        <div class="cv-actions"> <a class="button primary" download="jxsh-resume.pdf" href="assets/documents/resume/jxsh-resume.pdf"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download PDF</a> <button class="button" id="print-resume" type="button"><svg class="icon" aria-hidden="true"><use href="#print"/></svg>Print</button> </div>
         <h3>Professional summary</h3>
         <p>I run Techura Group in Western Australia, build Discord tools at Flare Systems and mentor young coders. I’ve completed a Certificate III in IT and enrolled in the Certificate IV in Information Technology (Networking) for 2027.</p>
         <h3>Experience</h3>
@@ -1336,10 +1346,6 @@
       </div>
     </article>
     <script>
-      document.querySelector('#experience .filters').addEventListener('change', () => {
-        document.querySelectorAll('#experience video').forEach(video => video.pause());
-      });
-
       (() => {
         const history = document.getElementById('staff-history');
         const entries = Array.from(history.querySelectorAll('details'));
