@@ -740,7 +740,7 @@ for (const example of all('.walkthrough')) {
     }
 
     .live-music[href] .live-label::after {
-      content: '\\2197';
+      content: '\u2197';
       margin-left: auto;
       font-size: .8rem;
     }
@@ -911,7 +911,7 @@ for (const example of all('.walkthrough')) {
 
   const dot = make('span', undefined, 'live-dot');
   const status = make('span');
-  const arrow = make('span', '\\2197');
+  const arrow = make('span', '\u2197');
 
   arrow.setAttribute('aria-hidden', 'true');
 
