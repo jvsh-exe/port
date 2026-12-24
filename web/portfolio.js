@@ -2092,35 +2092,64 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
     attachFooter();
   }
 })();
-
 /* Discord custom status styling */
 document.head.append(make('style', `
 .hero-body .live-custom:not([hidden]) {
   display: flex !important;
   align-items: center;
+  justify-content: flex-start;
   gap: 10px;
-  padding: 14px 16px !important;
-  margin-top: 12px;
-  min-height: 48px;
+  padding: 12px 14px !important;
+  margin: 8px 0 0;
+  min-height: 44px;
   width: 100%;
   border: 1px solid #ffffff15;
   border-radius: 10px;
   background: #ffffff05;
   box-sizing: border-box;
 }
+
 .hero-body .live-custom .live-art {
-  display: flex; align-items: center; justify-content: center;
-  width: 22px; height: 22px; flex-shrink: 0;
-  font-size: 17px; background: transparent; box-shadow: none; border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  font-size: 17px;
+  background: transparent;
+  box-shadow: none;
+  border: none;
 }
-.hero-body .live-custom .live-art img { width: 20px; height: 20px; object-fit: contain; }
-.hero-body .live-custom .live-copy { flex: 1; min-width: 0; }
+
+.hero-body .live-custom .live-art img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.hero-body .live-custom .live-copy {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
 .hero-body .live-custom .live-title {
-  font-family: Inter, sans-serif; font-size: 13px; font-weight: 500;
-  line-height: 1.5; color: #e2e8f0; margin: 0;
-  white-space: normal; overflow-wrap: anywhere;
+  font-family: Inter, sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #e2e8f0;
+  margin: 0;
+  text-align: left;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
+
 .hero-body .live-custom .live-label,
 .hero-body .live-custom .live-note,
-.hero-body .live-custom .live-foot { display: none !important; }
+.hero-body .live-custom .live-foot {
+  display: none !important;
+}
 `));
