@@ -740,7 +740,7 @@ for (const example of all('.walkthrough')) {
     }
 
     .live-music[href] .live-label::after {
-      content: 'â†—';
+      content: '\\2197';
       margin-left: auto;
       font-size: .8rem;
     }
