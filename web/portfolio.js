@@ -911,7 +911,7 @@ for (const example of all('.walkthrough')) {
 
   const dot = make('span', undefined, 'live-dot');
   const status = make('span');
-  const arrow = make('span', 'â†—');
+  const arrow = make('span', '\\2197');
 
   arrow.setAttribute('aria-hidden', 'true');
 
