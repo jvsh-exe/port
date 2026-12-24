@@ -57,7 +57,7 @@ all('.case[popover] video').forEach(video => {
 
 const examples = {
   welcome: 'Welcome to the server! Start in #rules, then introduce yourself in #lobby.',
-  roles: 'Choose the updates you’d like to receive. You can opt into feature news, community events or both.',
+  roles: 'Choose the updates youâ€™d like to receive. You can opt into feature news, community events or both.',
   report: 'Your report is private. Include a message link and a short description so the moderation team can review it.'
 };
 
@@ -76,18 +76,18 @@ all('[data-cmd]').forEach(button => {
 const flow = {
   start: [
     'Welcome to Techura. Which team would you like to reach?',
-    ['1 · Support', 'support'],
-    ['2 · Enquiries', 'enquiries']
+    ['1 Â· Support', 'support'],
+    ['2 Â· Enquiries', 'enquiries']
   ],
 
   support: [
     'Is this about an existing request?',
-    ['1 · Existing request', 'existing'],
-    ['2 · New issue', 'issue']
+    ['1 Â· Existing request', 'existing'],
+    ['2 Â· New issue', 'issue']
   ],
 
   existing: [
-    'Please have your ticket number ready. You’re joining the support queue.',
+    'Please have your ticket number ready. Youâ€™re joining the support queue.',
     ['Team unavailable', 'offline']
   ],
 
@@ -203,7 +203,7 @@ searchable('#skill-query', '.groups', (count, q) => {
     ? ''
     : count
       ? count + ' matching ' + (count === 1 ? 'group' : 'groups')
-      : 'No matches. Try “Docker”, “Discord” or “networking”.';
+      : 'No matches. Try â€œDockerâ€, â€œDiscordâ€ or â€œnetworkingâ€.';
 
   all('.groups>div').forEach(group => {
     group.hidden = !one('details:not([hidden])', group);
@@ -388,7 +388,7 @@ for (const form of [one('#contact-form'), one('#review-form')]) {
     data.consent = fields.consent === 'on';
 
     action.disabled = true;
-    action.textContent = review ? 'Submitting…' : 'Sending…';
+    action.textContent = review ? 'Submittingâ€¦' : 'Sendingâ€¦';
 
     feedback.replaceChildren();
 
@@ -414,8 +414,8 @@ for (const form of [one('#contact-form'), one('#review-form')]) {
       feedback.dataset.state = 'sent';
 
       feedback.textContent = review
-        ? 'Review received. I’ll check it before it appears here.'
-        : 'Message sent. It’s in my private inbox.';
+        ? 'Review received. Iâ€™ll check it before it appears here.'
+        : 'Message sent. Itâ€™s in my private inbox.';
 
     } catch (error) {
       feedback.dataset.state = 'error';
@@ -426,7 +426,7 @@ for (const form of [one('#contact-form'), one('#review-form')]) {
           .includes(error.name)
       ) {
         feedback.textContent =
-          'I couldn’t confirm delivery. Your text is still here. Check your connection and try again.';
+          'I couldnâ€™t confirm delivery. Your text is still here. Check your connection and try again.';
 
         const alternate = make(
           'button',
@@ -483,7 +483,7 @@ function entry(item) {
   if (item.stars) {
     const stars = make(
       'div',
-      '★'.repeat(item.stars),
+      'â˜…'.repeat(item.stars),
       'score'
     );
 
@@ -740,7 +740,7 @@ for (const example of all('.walkthrough')) {
     }
 
     .live-music[href] .live-label::after {
-      content: '↗';
+      content: 'â†—';
       margin-left: auto;
       font-size: .8rem;
     }
@@ -911,7 +911,7 @@ for (const example of all('.walkthrough')) {
 
   const dot = make('span', undefined, 'live-dot');
   const status = make('span');
-  const arrow = make('span', '↗');
+  const arrow = make('span', 'â†—');
 
   arrow.setAttribute('aria-hidden', 'true');
 
@@ -1014,7 +1014,7 @@ for (const example of all('.walkthrough')) {
     /^(?:roblox(?: (?:player|app|client))?|bloxstrap|corestrap)$/i;
 
   const named =
-    /^(?:Roblox\s*[:|–—-]\s*(.+)|(.+?)\s+(?:on|[-–—|])\s+Roblox)$/i;
+    /^(?:Roblox\s*[:|â€“â€”-]\s*(.+)|(.+?)\s+(?:on|[-â€“â€”|])\s+Roblox)$/i;
 
   function roblox(a) {
     return (
@@ -1044,7 +1044,7 @@ for (const example of all('.walkthrough')) {
     }
 
     if (
-      /^(?:in (?:a |an |the )?(?:game|menu|app|experience|lobby)|main menu|home|browsing|online|playing|unknown|in-game|connecting|loading|joining|idle|away|offline|website)[.…]*$/i.test(text)
+      /^(?:in (?:a |an |the )?(?:game|menu|app|experience|lobby)|main menu|home|browsing|online|playing|unknown|in-game|connecting|loading|joining|idle|away|offline|website)[.â€¦]*$/i.test(text)
     ) {
       return '';
     }
@@ -1199,8 +1199,8 @@ for (const example of all('.walkthrough')) {
           isRoblox
             ? make('i')
             : item === music
-              ? '♫'
-              : item.title.textContent[0] || '•'
+              ? 'â™«'
+              : item.title.textContent[0] || 'â€¢'
         );
 
         return;
@@ -1539,11 +1539,27 @@ for (const example of all('.walkthrough')) {
         : activity.type === 2 ? (activity.details || activity.name) : activity.name;
       item.box.classList.toggle('live-custom', activity.type === 4);
       item.note.textContent = activity.type === 4 ? '' :
-        activity.type === 2 ? [...new Set([activity.state, activity.name].filter(Boolean))].join(' · ') : [activity.details, activity.state].filter(Boolean).join(' · ');
+        activity.type === 2 ? [...new Set([activity.state, activity.name].filter(Boolean))].join(' Â· ') : [activity.details, activity.state].filter(Boolean).join(' Â· ');
       item.started = ms(activity.timestamps?.start);
       item.ended = ms(activity.timestamps?.end);
       item.foot.hidden = !item.started;
-      artwork(item, gameImage(activity));
+      if (activity.type === 4) {
+        item.art.replaceChildren();
+        item.title.textContent = activity.state || '';
+        if (activity.emoji?.id && /^\d+$/.test(activity.emoji.id)) {
+          const emoji = make('img');
+          emoji.src = `https://cdn.discordapp.com/emojis/${activity.emoji.id}.${activity.emoji.animated ? 'gif' : 'png'}`;
+          emoji.alt = activity.emoji.name || '';
+          emoji.onerror = () => item.art.replaceChildren('ðŸ’¬');
+          item.art.append(emoji);
+        } else {
+          item.art.textContent = activity.emoji?.name || 'ðŸ’¬';
+        }
+        item.started = item.ended = 0;
+        item.foot.hidden = true;
+      } else {
+        artwork(item, gameImage(activity));
+      }
       if (activity.type === 2 && item.started && item.ended > item.started) {
         item.progress = make('span', undefined, 'live-fill');
         item.rail = make('span', undefined, 'live-rail');
@@ -1610,7 +1626,7 @@ for (const example of all('.walkthrough')) {
       music.box.title = [
         track.song,
         music.note.textContent
-      ].filter(Boolean).join(' — ');
+      ].filter(Boolean).join(' â€” ');
 
       if (/^[a-zA-Z0-9]+$/.test(track.track_id || '')) {
         music.box.href =
@@ -1914,7 +1930,7 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
   flex-wrap: wrap;
 }
 .jx-bottom > div { flex-wrap: wrap; }
-.jx-bottom > div > * + *::before { content: "·"; margin-inline: .36rem; color: #747474; }
+.jx-bottom > div > * + *::before { content: "Â·"; margin-inline: .36rem; color: #747474; }
 .jx-bottom time { font-variant-numeric: tabular-nums; }
 .jx-bottom a { color: #b3b3b3; text-underline-offset: .2rem; }
 @media (max-width: 66rem) {
@@ -1972,7 +1988,7 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
               </svg>
               Jxsh
             </a>
-            <p>I’m Jxsh, based in Perth. I run Techura Group and build Discord tools with the team at Flare Systems.</p>
+            <p>Iâ€™m Jxsh, based in Perth. I run Techura Group and build Discord tools with the team at Flare Systems.</p>
             <a class="jx-presence" href="https://discord.com/users/1583537522330574879" target="_blank" rel="noopener noreferrer">
               <span class="jx-dot" aria-hidden="true"></span><span class="jx-status">Discord profile</span>
             </a>
@@ -1989,7 +2005,7 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
             <a href="#timeline">Timeline</a>
             <a href="#skills">Skills</a>
             <a href="#reviews">Reviews</a>
-            <button type="button" popovertarget="resume">Résumé</button>
+            <button type="button" popovertarget="resume">RÃ©sumÃ©</button>
           </nav>
           <nav aria-label="Work and community">
             <h3>Work &amp; community</h3>
@@ -2026,7 +2042,7 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
           </g>
         </svg>
         <div class="jx-bottom">
-          <span>Copyright © <span class="jx-year">2026</span> Jxsh. All rights reserved.</span>
+          <span>Copyright Â© <span class="jx-year">2026</span> Jxsh. All rights reserved.</span>
           <div><span>Perth, WA</span><time class="jx-local-time" hidden></time><a href="#home">Back to top</a></div>
         </div>
       </div>
@@ -2076,3 +2092,35 @@ footer#connect:has(.jx-base) { padding-bottom: 0; }
     attachFooter();
   }
 })();
+
+/* Discord custom status styling */
+document.head.append(make('style', `
+.hero-body .live-custom:not([hidden]) {
+  display: flex !important;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 16px !important;
+  margin-top: 12px;
+  min-height: 48px;
+  width: 100%;
+  border: 1px solid #ffffff15;
+  border-radius: 10px;
+  background: #ffffff05;
+  box-sizing: border-box;
+}
+.hero-body .live-custom .live-art {
+  display: flex; align-items: center; justify-content: center;
+  width: 22px; height: 22px; flex-shrink: 0;
+  font-size: 17px; background: transparent; box-shadow: none; border: none;
+}
+.hero-body .live-custom .live-art img { width: 20px; height: 20px; object-fit: contain; }
+.hero-body .live-custom .live-copy { flex: 1; min-width: 0; }
+.hero-body .live-custom .live-title {
+  font-family: Inter, sans-serif; font-size: 13px; font-weight: 500;
+  line-height: 1.5; color: #e2e8f0; margin: 0;
+  white-space: normal; overflow-wrap: anywhere;
+}
+.hero-body .live-custom .live-label,
+.hero-body .live-custom .live-note,
+.hero-body .live-custom .live-foot { display: none !important; }
+`));
