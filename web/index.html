@@ -185,25 +185,63 @@
         #staff-history .staff-icon { align-self: start; margin-top: .25rem; }
       }
 
-      /* Technologies I work with */
-      #technologies .tech-row {
-        display: flex; flex-wrap: nowrap; gap: .8rem;
-        overflow-x: auto; padding: .5rem .15rem 1rem;
-        margin: 1.25rem 0 0; list-style: none;
-        scroll-snap-type: x proximity; scrollbar-width: thin;
-      }
-      #technologies .tech-item {
-        flex: 0 0 108px; min-height: 108px; box-sizing: border-box;
-        display: flex; flex-direction: column; align-items: center;
-        justify-content: center; gap: .65rem; padding: .85rem .4rem;
-        border: 1px solid var(--line, #ffffff20); border-radius: 12px;
-        background: #ffffff05; text-align: center; scroll-snap-align: start;
-        transition: background .2s, border-color .2s, transform .2s;
-      }
-      #technologies .tech-item:hover { background: #ffffff0c; border-color: var(--accent, #8daaff); transform: translateY(-3px); }
-      #technologies .tech-item img { width: 38px; height: 38px; object-fit: contain; }
-      #technologies .tech-item span { font-size: .78rem; line-height: 1.25; color: var(--soft, #ddd); }
-      #technologies .tech-description { color: var(--muted); margin-top: .6rem; }
+.tech-row {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  overflow-x: auto;
+  list-style: none;
+  padding: 24px 4px;
+  margin: 0;
+  scrollbar-width: none;
+}
+
+.tech-row::-webkit-scrollbar {
+  display: none;
+}
+
+.tech-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 76px;
+  gap: 12px;
+  padding: 8px 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: transform .2s ease;
+}
+
+.tech-item img {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  transition: transform .2s ease;
+}
+
+.tech-item span {
+  font-size: 11px;
+  font-weight: 500;
+  color: #9299a5;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.tech-item:hover {
+  transform: translateY(-5px);
+  background: transparent;
+  border: none;
+}
+
+.tech-item:hover img {
+  transform: scale(1.12);
+}
+
+.tech-item:hover span {
+  color: #fff;
+}
       @media (prefers-reduced-motion: reduce) { #technologies .tech-item { transition: none; } }
     </style>
   </head>
