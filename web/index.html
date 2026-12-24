@@ -184,6 +184,27 @@
         #staff-history .staff-body { padding-left: 0; }
         #staff-history .staff-icon { align-self: start; margin-top: .25rem; }
       }
+
+      /* Technologies I work with */
+      #technologies .tech-row {
+        display: flex; flex-wrap: nowrap; gap: .8rem;
+        overflow-x: auto; padding: .5rem .15rem 1rem;
+        margin: 1.25rem 0 0; list-style: none;
+        scroll-snap-type: x proximity; scrollbar-width: thin;
+      }
+      #technologies .tech-item {
+        flex: 0 0 108px; min-height: 108px; box-sizing: border-box;
+        display: flex; flex-direction: column; align-items: center;
+        justify-content: center; gap: .65rem; padding: .85rem .4rem;
+        border: 1px solid var(--line, #ffffff20); border-radius: 12px;
+        background: #ffffff05; text-align: center; scroll-snap-align: start;
+        transition: background .2s, border-color .2s, transform .2s;
+      }
+      #technologies .tech-item:hover { background: #ffffff0c; border-color: var(--accent, #8daaff); transform: translateY(-3px); }
+      #technologies .tech-item img { width: 38px; height: 38px; object-fit: contain; }
+      #technologies .tech-item span { font-size: .78rem; line-height: 1.25; color: var(--soft, #ddd); }
+      #technologies .tech-description { color: var(--muted); margin-top: .6rem; }
+      @media (prefers-reduced-motion: reduce) { #technologies .tech-item { transition: none; } }
     </style>
   </head>
   <body>
@@ -752,6 +773,41 @@
             </li>
           </ol>
         </div>
+      </section>
+      <section aria-labelledby="technologies-title" class="section" id="technologies">
+        <h2 id="technologies-title">Technologies I work with</h2>
+        <p class="tech-description">The platforms, languages and tools I use across infrastructure, development and IT operations.</p>
+        <!-- Add your own icons to assets/technologies/ and duplicate any item below. -->
+        <ul class="tech-row" aria-label="Technology stack" tabindex="0">
+          <li class="tech-item"><img src="assets/technologies/windows-server.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Windows Server</span></li>
+          <li class="tech-item"><img src="assets/technologies/microsoft-365.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Microsoft 365</span></li>
+          <li class="tech-item"><img src="assets/technologies/entra-id.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Entra ID</span></li>
+          <li class="tech-item"><img src="assets/technologies/intune.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Intune</span></li>
+          <li class="tech-item"><img src="assets/technologies/powershell.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>PowerShell</span></li>
+          <li class="tech-item"><img src="assets/technologies/docker.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Docker</span></li>
+          <li class="tech-item"><img src="assets/technologies/vmware.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>VMware</span></li>
+          <li class="tech-item"><img src="assets/technologies/linux.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Linux</span></li>
+          <li class="tech-item"><img src="assets/technologies/html5.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>HTML5</span></li>
+          <li class="tech-item"><img src="assets/technologies/css3.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>CSS3</span></li>
+          <li class="tech-item"><img src="assets/technologies/javascript.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>JavaScript</span></li>
+          <li class="tech-item"><img src="assets/technologies/python.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Python</span></li>
+          <li class="tech-item"><img src="assets/technologies/nodejs.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Node.js</span></li>
+          <li class="tech-item"><img src="assets/technologies/github.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>GitHub</span></li>
+          <li class="tech-item"><img src="assets/technologies/discordjs.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Discord.js</span></li>
+          <li class="tech-item"><img src="assets/technologies/portainer.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Portainer</span></li>
+          <li class="tech-item"><img src="assets/technologies/technitium.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Technitium DNS</span></li>
+          <li class="tech-item"><img src="assets/technologies/glpi.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>GLPI</span></li>
+          <li class="tech-item"><img src="assets/technologies/netbox.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>NetBox</span></li>
+          <li class="tech-item"><img src="assets/technologies/tailscale.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Tailscale</span></li>
+          <li class="tech-item"><img src="assets/technologies/netbird.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>NetBird</span></li>
+          <li class="tech-item"><img src="assets/technologies/twingate.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Twingate</span></li>
+          <li class="tech-item"><img src="assets/technologies/gitbook.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>GitBook</span></li>
+          <li class="tech-item"><img src="assets/technologies/freepbx.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>FreePBX</span></li>
+          <li class="tech-item"><img src="assets/technologies/uptime-kuma.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Uptime Kuma</span></li>
+          <li class="tech-item"><img src="assets/technologies/pi-hole.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Pi-hole</span></li>
+          <li class="tech-item"><img src="assets/technologies/nginx-proxy-manager.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Nginx Proxy Manager</span></li>
+          <li class="tech-item"><img src="assets/technologies/dozzle.svg" alt="" loading="lazy" width="38" height="38" onerror="this.hidden=true"><span>Dozzle</span></li>
+        </ul>
       </section>
       <section aria-labelledby="skills-title" class="section skills" id="skills">
         <div class="section-heading">
